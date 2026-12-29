@@ -1,3 +1,5 @@
+import { JoeModelCore } from "./joe.js";
+
 const STORAGE_KEY = "joe-ai-chat-v1";
 
 const els = {
@@ -17,6 +19,7 @@ const els = {
 
 let messages = loadHistory();
 let busy = false;
+let joe = null;
 
 /* ---------- History ---------- */
 
@@ -214,13 +217,50 @@ function applyInfo(info) {
   }
 }
 
-async function loadConfig() {
+/* ---------- Joe runs in the browser ---------- */
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function loadTrainingData() {
+  // On a normal host, try the local Node server first so new files in
+  // training-data/ work right away without a rebuild.
+  const isGitHubPages = window.location.hostname.endsWith("github.io");
+  if (!isGitHubPages) {
+    try {
+      const res = await fetch("api/training", { cache: "no-store" });
+      if (res.ok) {
+        const data = await res.json();
+        if (data && Array.isArray(data.files)) return data;
+      }
+    } catch {
+      /* No local server. Use the bundled training data below. */
+    }
+  }
+
+  // Static site (GitHub Pages): the build put the training data in training-data.js.
+  const bundle = await import("./training-data.js");
+  return {
+    prompt: typeof bundle.prompt === "string" ? bundle.prompt : "",
+    files: Array.isArray(bundle.files) ? bundle.files : [],
+  };
+}
+
+async function initJoe() {
+  setBusy(true);
   try {
-    const res = await fetch("/api/config", { cache: "no-store" });
-    if (!res.ok) throw new Error("bad status");
-    applyInfo(await res.json());
-  } catch {
+    const data = await loadTrainingData();
+    const core = new JoeModelCore();
+    core.trainFromTexts(data.prompt || "", data.files || []);
+    joe = core;
+    applyInfo(joe.info());
+  } catch (error) {
+    joe = null;
     applyInfo({ ready: false });
+    showError("Joe could not load his training data. Reload the page and try again.");
+  } finally {
+    setBusy(false);
   }
 }
 
@@ -253,31 +293,17 @@ async function sendMessage(text) {
   showTyping();
 
   try {
-    const res = await fetch("/api/chat", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ messages: messages.slice(-24) }),
-    });
+    await sleep(350);
+    if (!joe) throw new Error("Joe is still loading. Wait a second and try again.");
 
-    let data = null;
-    try {
-      data = await res.json();
-    } catch {
-      data = null;
-    }
-
-    if (!res.ok) {
-      throw new Error(data?.error || `Request failed (HTTP ${res.status}).`);
-    }
-
-    const reply = typeof data?.reply === "string" ? data.reply.trim() : "";
+    const result = joe.reply(content);
+    const reply = typeof result?.reply === "string" ? result.reply.trim() : "";
     if (!reply) throw new Error("Joe sent an empty answer.");
 
     hideTyping();
     messages.push({ role: "assistant", content: reply });
     saveHistory();
     render();
-    if (typeof data?.ready === "boolean") applyInfo(data);
   } catch (error) {
     hideTyping();
     showError(error?.message || "Joe could not answer. Try again.");
@@ -321,5 +347,4 @@ els.chips.addEventListener("click", (event) => {
 
 render();
 autoGrow();
-loadConfig();
-els.input.focus();
+initJoe();
