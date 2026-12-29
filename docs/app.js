@@ -115,7 +115,12 @@ function makeAvatar() {
   const avatar = document.createElement("div");
   avatar.className = "avatar small";
   avatar.setAttribute("aria-hidden", "true");
-  avatar.textContent = "J";
+  const img = document.createElement("img");
+  img.src = "favicon.svg";
+  img.alt = "";
+  img.width = 28;
+  img.height = 28;
+  avatar.appendChild(img);
   return avatar;
 }
 
