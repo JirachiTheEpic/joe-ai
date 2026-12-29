@@ -6,7 +6,8 @@
   "description": "Joe, a small local language model that learns from the training-data folder and talks in a web chat.",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node --watch server.js",
+    "build": "node scripts/build-site.mjs"
   },
   "engines": {
     "node": ">=20.12"

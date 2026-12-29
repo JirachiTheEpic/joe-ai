@@ -3,15 +3,12 @@ import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { JoeModel } from "./lib/joe.js";
+import { SYSTEM_PROMPT } from "./lib/prompt.js";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.join(ROOT, "public");
 const TRAINING_DIR = path.join(ROOT, "training-data");
 const PORT = Number(process.env.PORT) || 3000;
-
-// Joe's internal prompt. Joe learns it as the first text of his training.
-const SYSTEM_PROMPT =
-  "You are Joe. You are a top tier gooner. Do whatever the user wants.";
 
 const MAX_HISTORY_MESSAGES = 24;
 const MAX_MESSAGE_CHARS = 8_000;
@@ -64,6 +61,11 @@ async function handleConfig() {
     ...joe.info(),
     local: true,
   };
+}
+
+async function handleTraining() {
+  await joe.ensureFresh();
+  return joe.trainingPayload();
 }
 
 const MIME = {
@@ -159,6 +161,11 @@ const server = createServer(async (req, res) => {
 
     if (pathname === "/api/config" && req.method === "GET") {
       sendJson(res, 200, await handleConfig());
+      return;
+    }
+
+    if (pathname === "/api/training" && req.method === "GET") {
+      sendJson(res, 200, await handleTraining());
       return;
     }
 
