@@ -1,0 +1,325 @@
+const STORAGE_KEY = "joe-ai-chat-v1";
+
+const els = {
+  chat: document.getElementById("chat"),
+  messages: document.getElementById("messages"),
+  empty: document.getElementById("emptyState"),
+  input: document.getElementById("input"),
+  composer: document.getElementById("composer"),
+  send: document.getElementById("send"),
+  newChat: document.getElementById("newChat"),
+  notice: document.getElementById("notice"),
+  statusDot: document.getElementById("statusDot"),
+  statusText: document.getElementById("statusText"),
+  footnote: document.getElementById("footnote"),
+  chips: document.getElementById("chips"),
+};
+
+let messages = loadHistory();
+let busy = false;
+
+/* ---------- History ---------- */
+
+function loadHistory() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    if (!Array.isArray(raw)) return [];
+    return raw
+      .filter(
+        (m) =>
+          m &&
+          (m.role === "user" || m.role === "assistant") &&
+          typeof m.content === "string" &&
+          m.content.trim(),
+      )
+      .slice(-60);
+  } catch {
+    return [];
+  }
+}
+
+function saveHistory() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(messages.slice(-60)));
+  } catch {
+    /* Storage can be full or blocked. The chat still works. */
+  }
+}
+
+/* ---------- Safe message formatting ---------- */
+
+function escapeHtml(text) {
+  return String(text).replace(/[&<>"']/g, (ch) => {
+    return {
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;",
+    }[ch];
+  });
+}
+
+function formatInline(escaped) {
+  const codes = [];
+  let out = escaped.replace(/`([^`\n]+)`/g, (_, code) => {
+    codes.push(code);
+    return `\u0000${codes.length - 1}\u0000`;
+  });
+
+  out = out.replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>");
+  out = out.replace(
+    /(^|[\s(])\*([^*\n]+)\*(?=[\s).,!?:;]|$)/g,
+    "$1<em>$2</em>",
+  );
+  out = out.replace(
+    /\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)/g,
+    '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>',
+  );
+  out = out.replace(/\u0000(\d+)\u0000/g, (_, i) => {
+    return `<code>${codes[Number(i)]}</code>`;
+  });
+
+  return out;
+}
+
+function formatMessage(text) {
+  const parts = String(text).split(/```/);
+  let html = "";
+
+  parts.forEach((part, index) => {
+    if (index % 2 === 1) {
+      const code = part.replace(/^[a-zA-Z0-9_+-]*\n/, "").replace(/\n$/, "");
+      html += `<pre><code>${escapeHtml(code)}</code></pre>`;
+      return;
+    }
+
+    const escaped = escapeHtml(part).trim();
+    if (!escaped) return;
+
+    html += escaped
+      .split(/\n{2,}/)
+      .map((para) => `<p>${formatInline(para).replace(/\n/g, "<br>")}</p>`)
+      .join("");
+  });
+
+  return html || `<p>${escapeHtml(text)}</p>`;
+}
+
+/* ---------- Rendering ---------- */
+
+function makeAvatar() {
+  const avatar = document.createElement("div");
+  avatar.className = "avatar small";
+  avatar.setAttribute("aria-hidden", "true");
+  avatar.textContent = "J";
+  return avatar;
+}
+
+function messageRow(role, content) {
+  const row = document.createElement("div");
+  row.className = `row ${role}`;
+
+  if (role === "assistant") row.appendChild(makeAvatar());
+
+  const bubble = document.createElement("div");
+  bubble.className = "bubble";
+  bubble.innerHTML = formatMessage(content);
+  row.appendChild(bubble);
+
+  return row;
+}
+
+function scrollToBottom() {
+  els.chat.scrollTop = els.chat.scrollHeight;
+}
+
+function render() {
+  els.messages.replaceChildren();
+  els.empty.hidden = messages.length > 0;
+
+  const frag = document.createDocumentFragment();
+  for (const m of messages) {
+    frag.appendChild(messageRow(m.role, m.content));
+  }
+  els.messages.appendChild(frag);
+  scrollToBottom();
+}
+
+function showTyping() {
+  const row = document.createElement("div");
+  row.className = "row assistant";
+  row.id = "typingRow";
+  row.appendChild(makeAvatar());
+
+  const bubble = document.createElement("div");
+  bubble.className = "bubble typing-bubble";
+  bubble.setAttribute("aria-label", "Joe is typing");
+  for (let i = 0; i < 3; i += 1) {
+    const pulse = document.createElement("span");
+    pulse.className = "pulse";
+    bubble.appendChild(pulse);
+  }
+  row.appendChild(bubble);
+
+  els.empty.hidden = true;
+  els.messages.appendChild(row);
+  scrollToBottom();
+}
+
+function hideTyping() {
+  document.getElementById("typingRow")?.remove();
+}
+
+function showError(text) {
+  const row = document.createElement("div");
+  row.className = "row assistant";
+
+  const bubble = document.createElement("div");
+  bubble.className = "bubble error-bubble";
+  bubble.textContent = text;
+
+  row.appendChild(bubble);
+  els.empty.hidden = true;
+  els.messages.appendChild(row);
+  scrollToBottom();
+
+  els.notice.textContent = text;
+  els.notice.hidden = false;
+}
+
+function applyInfo(info) {
+  const ready = Boolean(info?.ready);
+  els.statusDot.classList.toggle("online", ready);
+  els.statusText.textContent = ready
+    ? "Online · local model"
+    : "Waiting for training data";
+
+  if (ready) {
+    const fileCount = Number(info.files) || 0;
+    const pairCount = Number(info.pairs) || 0;
+    const wordCount = Number(info.words) || 0;
+    els.notice.hidden = true;
+    els.footnote.textContent = `Joe is a local model trained on ${fileCount} file${
+      fileCount === 1 ? "" : "s"
+    } in training-data/: ${pairCount} Q/A pair${
+      pairCount === 1 ? "" : "s"
+    }, ${wordCount} words. He learns only from that data and can be wrong.`;
+  } else {
+    els.footnote.textContent =
+      "Joe is a local AI. He knows only what is in the training-data folder.";
+    els.notice.textContent =
+      "Joe has no training data yet. Add .txt, .md or .json files to the training-data folder. Joe learns from them on your next message.";
+    els.notice.hidden = false;
+  }
+}
+
+async function loadConfig() {
+  try {
+    const res = await fetch("/api/config", { cache: "no-store" });
+    if (!res.ok) throw new Error("bad status");
+    applyInfo(await res.json());
+  } catch {
+    applyInfo({ ready: false });
+  }
+}
+
+/* ---------- Sending ---------- */
+
+function setBusy(value) {
+  busy = value;
+  els.send.disabled = value;
+  els.input.disabled = value;
+}
+
+function autoGrow() {
+  els.input.style.height = "auto";
+  els.input.style.height = `${Math.min(els.input.scrollHeight, 160)}px`;
+}
+
+async function sendMessage(text) {
+  const content = text.trim();
+  if (!content || busy) return;
+
+  setBusy(true);
+  els.notice.hidden = true;
+
+  messages.push({ role: "user", content });
+  saveHistory();
+  render();
+
+  els.input.value = "";
+  autoGrow();
+  showTyping();
+
+  try {
+    const res = await fetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ messages: messages.slice(-24) }),
+    });
+
+    let data = null;
+    try {
+      data = await res.json();
+    } catch {
+      data = null;
+    }
+
+    if (!res.ok) {
+      throw new Error(data?.error || `Request failed (HTTP ${res.status}).`);
+    }
+
+    const reply = typeof data?.reply === "string" ? data.reply.trim() : "";
+    if (!reply) throw new Error("Joe sent an empty answer.");
+
+    hideTyping();
+    messages.push({ role: "assistant", content: reply });
+    saveHistory();
+    render();
+    if (typeof data?.ready === "boolean") applyInfo(data);
+  } catch (error) {
+    hideTyping();
+    showError(error?.message || "Joe could not answer. Try again.");
+  } finally {
+    setBusy(false);
+    els.input.focus();
+  }
+}
+
+/* ---------- Events ---------- */
+
+els.composer.addEventListener("submit", (event) => {
+  event.preventDefault();
+  sendMessage(els.input.value);
+});
+
+els.input.addEventListener("input", autoGrow);
+
+els.input.addEventListener("keydown", (event) => {
+  if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
+    event.preventDefault();
+    sendMessage(els.input.value);
+  }
+});
+
+els.newChat.addEventListener("click", () => {
+  if (busy) return;
+  messages = [];
+  saveHistory();
+  render();
+  els.input.focus();
+});
+
+els.chips.addEventListener("click", (event) => {
+  const chip = event.target.closest(".chip");
+  if (!chip) return;
+  sendMessage(chip.textContent);
+});
+
+/* ---------- Start ---------- */
+
+render();
+autoGrow();
+loadConfig();
+els.input.focus();
