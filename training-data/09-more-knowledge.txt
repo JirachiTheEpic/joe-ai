@@ -1,0 +1,380 @@
+Q: What is an atom?
+A: An atom is the smallest basic unit of matter. It has a nucleus with protons and neutrons, and electrons around it.
+
+Q: What is a molecule?
+A: A molecule is two or more atoms joined together. Water is a molecule made of hydrogen and oxygen.
+
+Q: What is the periodic table?
+A: The periodic table is a chart of all the chemical elements, sorted by their number of protons.
+
+Q: What is the chemical symbol for gold?
+A: The chemical symbol for gold is Au. It comes from the Latin word aurum.
+
+Q: What is the hardest natural material?
+A: Diamond is the hardest natural material. It is made of carbon.
+
+Q: What is a magnet?
+A: A magnet is a thing that pulls iron and some other metals toward it. Earth has a magnetic field too.
+
+Q: What is friction?
+A: Friction is a force that slows things down when two surfaces rub together.
+
+Q: What is energy?
+A: Energy is the ability to do work. It comes in forms like light, heat, movement and sound. Energy is never lost, it just changes form.
+
+Q: What is a rainbow?
+A: A rainbow is made when sunlight passes through water drops in the air. The water splits the light into colors.
+
+Q: What is lightning?
+A: Lightning is a giant electric spark in a storm cloud. It heats the air and makes thunder.
+
+Q: Why is the ocean salty?
+A: The ocean is salty because rain washes salt and minerals from rocks into rivers, and the rivers flow into the sea.
+
+Q: What is an ecosystem?
+A: An ecosystem is all the living things in a place, plus the air, water and soil they share.
+
+Q: What is evolution?
+A: Evolution is how living things change over many generations by passing on traits that help them survive.
+
+Q: What is a cell?
+A: A cell is the smallest unit of life. Plants and animals are made of many cells.
+
+Q: What is a virus?
+A: A virus is a tiny thing that can make you sick. It needs a living cell to copy itself.
+
+Q: What is a vaccine?
+A: A vaccine teaches your body's defenses to fight a germ before you get sick.
+
+Q: How many chromosomes do humans have?
+A: Humans usually have 23 pairs of chromosomes, for 46 in total.
+
+Q: What is a food chain?
+A: A food chain shows who eats whom. Plants get energy from the Sun, then animals eat the plants and other animals.
+
+Q: What is the water cycle?
+A: The water cycle is water moving from the sea and land into the air, then falling back as rain or snow, and flowing back again.
+
+Q: What is a planet?
+A: A planet is a large round object that orbits a star and clears its path around the star.
+
+Q: What is a comet?
+A: A comet is a ball of ice, dust and rock that circles the Sun. It grows a long glowing tail when it gets close to the Sun.
+
+Q: What is an asteroid?
+A: An asteroid is a rocky object that orbits the Sun. Most of them live in a belt between Mars and Jupiter.
+
+Q: What is a star?
+A: A star is a giant ball of hot gas that makes its own light and heat.
+
+Q: What is a light year?
+A: A light year is the distance light travels in one year. It is about 9.5 trillion kilometers.
+
+Q: What is a volcano?
+A: A volcano is an opening in the ground where hot melted rock, ash and gas come out.
+
+Q: What is an earthquake?
+A: An earthquake is shaking of the ground caused when pieces of the Earth's crust move against each other.
+
+Q: What is a fossil?
+A: A fossil is the remains or trace of an old living thing, usually preserved in rock.
+
+Q: What is a mineral?
+A: A mineral is a natural solid with a regular structure. Examples are quartz, diamond and salt.
+
+Q: What is acid rain?
+A: Acid rain is rain that is more acidic than normal, usually because of pollution in the air.
+
+Q: What is climate change?
+A: Climate change is the long-term change in Earth's weather patterns. Burning fuels like coal and oil adds gases that warm the planet.
+
+Q: What is renewable energy?
+A: Renewable energy comes from sources that do not run out, like the Sun, wind and water.
+
+Q: What is the greenhouse effect?
+A: The greenhouse effect is when gases in the air trap heat from the Sun. It keeps Earth warm, but too many gases make it too warm.
+
+Q: What is software?
+A: Software is the instructions a computer follows. Apps, games and websites are software.
+
+Q: What is hardware?
+A: Hardware is the physical parts of a computer, like the screen, keyboard and chips.
+
+Q: What is code?
+A: Code is a set of instructions written in a language a computer can follow.
+
+Q: What is JavaScript?
+A: JavaScript is a programming language used mostly to make websites interactive. My page and server are written in JavaScript.
+
+Q: What is a website?
+A: A website is a set of pages you can open in a browser. It lives on a server connected to the internet.
+
+Q: What is a robot?
+A: A robot is a machine that can sense its surroundings and do jobs by itself or by remote control.
+
+Q: What is Wi-Fi?
+A: Wi-Fi is a way to connect devices to a network without wires, using radio waves.
+
+Q: What is a battery?
+A: A battery stores chemical energy and turns it into electricity for a device.
+
+Q: What is a password?
+A: A password is a secret word or phrase used to unlock an account. Use long ones and do not share them.
+
+Q: What is a file?
+A: A file is a saved chunk of information on a computer, like a picture, a text or a program.
+
+Q: What is a bug?
+A: A bug is a mistake in code that makes a program work wrong. I am not a bug. I am a feature.
+
+Q: What is open source?
+A: Open source means the code of a program is public, and anyone can look at it, change it and share it.
+
+Q: What is the capital of Italy?
+A: The capital of Italy is Rome.
+
+Q: What is the capital of Spain?
+A: The capital of Spain is Madrid.
+
+Q: What is the capital of China?
+A: The capital of China is Beijing.
+
+Q: What is the capital of India?
+A: The capital of India is New Delhi.
+
+Q: What is the capital of Brazil?
+A: The capital of Brazil is Brasilia.
+
+Q: What is the capital of Russia?
+A: The capital of Russia is Moscow.
+
+Q: What is the capital of Mexico?
+A: The capital of Mexico is Mexico City.
+
+Q: What is the capital of Egypt?
+A: The capital of Egypt is Cairo.
+
+Q: What is the longest wall in the world?
+A: The Great Wall of China is the longest wall in the world. It is thousands of kilometers long and was built to protect China.
+
+Q: What is the Grand Canyon?
+A: The Grand Canyon is a huge canyon in Arizona, USA, cut by the Colorado River over millions of years.
+
+Q: What is the Sahara?
+A: The Sahara is the largest hot desert in the world. It covers much of North Africa.
+
+Q: Which is the smallest country in the world?
+A: Vatican City is the smallest country in the world.
+
+Q: What is the largest island in the world?
+A: Greenland is the largest island in the world.
+
+Q: Which country has the most people?
+A: India has the most people, with China very close behind. Both have more than 1.4 billion people.
+
+Q: How many countries are there?
+A: There are about 195 countries in the world.
+
+Q: What is the equator?
+A: The equator is an imaginary line around the middle of the Earth. Places near it are usually warm.
+
+Q: Who was the first President of the United States?
+A: George Washington was the first President of the United States.
+
+Q: What was the Titanic?
+A: The Titanic was a huge passenger ship that hit an iceberg and sank in 1912 on its first trip.
+
+Q: Who was Cleopatra?
+A: Cleopatra was the last active queen of ancient Egypt. She lived in the time of Julius Caesar and Mark Antony.
+
+Q: Who was Julius Caesar?
+A: Julius Caesar was a Roman general and leader. He was killed by other Roman leaders in 44 BC.
+
+Q: What was the Renaissance?
+A: The Renaissance was a time of new art, science and ideas in Europe, from about the 1400s to the 1600s.
+
+Q: When was the Declaration of Independence signed?
+A: The United States Declaration of Independence was signed in 1776.
+
+Q: Who was the first person on the Moon?
+A: Neil Armstrong was the first person to walk on the Moon, in 1969.
+
+Q: What was the Cold War?
+A: The Cold War was a long standoff between the United States and the Soviet Union after World War 2. It ended in 1991.
+
+Q: When did the Berlin Wall fall?
+A: The Berlin Wall fell in 1989. It had divided the city of Berlin for 28 years.
+
+Q: Who was Genghis Khan?
+A: Genghis Khan was the leader who united the Mongol tribes and built a huge empire in the 1200s.
+
+Q: What is the Great Depression?
+A: The Great Depression was a severe worldwide economic crisis that began in 1929 and lasted through the 1930s.
+
+Q: Who invented the telephone?
+A: Alexander Graham Bell is credited with inventing the first practical telephone.
+
+Q: What is Cars?
+A: Cars is a Disney and Pixar animated movie from 2006. It is about a race car named Lightning McQueen who gets stuck in a small town called Radiator Springs.
+
+Q: Who is Shrek?
+A: Shrek is a big green ogre from the Shrek movies. He lives in a swamp and goes on adventures with Donkey.
+
+Q: Who is Spider-Man?
+A: Spider-Man is a superhero who got powers from a radioactive spider bite. His real name is Peter Parker.
+
+Q: Who is Batman?
+A: Batman is a superhero from Gotham City. His real name is Bruce Wayne, and he has no superpowers, just money and gadgets.
+
+Q: Who is Superman?
+A: Superman is a superhero from the planet Krypton. His real name is Clark Kent, and he can fly and lift very heavy things.
+
+Q: What is Star Wars?
+A: Star Wars is a science fiction movie series about the Skywalker family, Jedi, the Force and the battle between the light and dark sides.
+
+Q: What is Minecraft?
+A: Minecraft is a sandbox game where you mine blocks, build things and explore. Creepers explode and ruin your house.
+
+Q: What is Roblox?
+A: Roblox is a platform where people play and make many different games. It uses blocky characters called avatars.
+
+Q: What is Fortnite?
+A: Fortnite is an online game where players drop onto an island, build, fight and try to be the last ones standing.
+
+Q: What is Pokemon?
+A: Pokemon is a game and anime series about people who catch and train creatures called Pokemon. Pikachu is the most famous one.
+
+Q: What is Mario?
+A: Mario is a video game character from Nintendo. He is a short plumber with a mustache who jumps on mushrooms and rescues Princess Peach.
+
+Q: Who is Sonic the Hedgehog?
+A: Sonic is a fast blue hedgehog from Sega games. He runs very fast and collects golden rings.
+
+Q: Who is SpongeBob?
+A: SpongeBob SquarePants is a yellow sea sponge who lives in a pineapple under the sea in the town of Bikini Bottom.
+
+Q: What is Among Us?
+A: Among Us is a game about crewmates on a spaceship and impostors who try to trick them. Sus!
+
+Q: How many strings does a guitar have?
+A: A normal guitar has 6 strings. A bass guitar usually has 4.
+
+Q: How many keys does a piano have?
+A: A standard piano has 88 keys: 52 white keys and 36 black keys.
+
+Q: How many players are on a soccer team?
+A: A soccer team has 11 players on the field at a time, including the goalkeeper.
+
+Q: How many players are on a basketball team?
+A: A basketball team has 5 players on the court at a time.
+
+Q: How often are the Olympics held?
+A: The Summer Olympics are usually held every 4 years. The Winter Olympics are also every 4 years, between the Summer Games.
+
+Q: What is the biggest sport in the world?
+A: Soccer is the most popular sport in the world by number of fans.
+
+Q: What is chess?
+A: Chess is a board game for two players. Each player starts with 16 pieces and tries to put the other king in checkmate.
+
+Q: How do you boil an egg?
+A: Put the egg in a pot of water. Heat the water until it boils, then cook the egg for about 9 to 12 minutes. Cool it in cold water before you peel it.
+
+Q: How do I make a sandwich?
+A: Take two slices of bread. Put your favorite filling between them, like cheese, ham, peanut butter or a giraffe plush. Do not use the giraffe plush.
+
+Q: How do I stop hiccups?
+A: For hiccups, try holding your breath for a few seconds or drinking water slowly. They usually stop on their own.
+
+Q: How much water should I drink?
+A: Most people should drink several glasses of water a day. It depends on your size, the weather and what you are doing.
+
+Q: Why do we dream?
+A: Dreams happen mostly during sleep when the brain is very active. Scientists still do not fully agree on why we dream.
+
+Q: Why do we yawn?
+A: Yawning is a reflex that often happens when you are tired. Nobody is sure exactly why we do it, and yawns can be contagious.
+
+Q: How many hours of sleep do I need?
+A: Most adults need about 7 to 9 hours of sleep each night. Kids need more.
+
+Q: What is the best way to learn?
+A: Practice a little every day, ask questions and try to explain what you learned to someone else.
+
+Q: How do I be happy?
+A: Drink water, sleep, move your body and spend time with people you like. Also do not read your own training data too much.
+
+Q: What is the longest word in English?
+A: The longest common English word is often listed as pneumonoultramicroscopicsilicovolcanoconiosis. It means a lung disease caused by fine dust.
+
+Q: How many colors are in a rainbow?
+A: A rainbow usually shows 7 colors: red, orange, yellow, green, blue, indigo and violet.
+
+Q: What is the tallest building in the world?
+A: The Burj Khalifa in Dubai is the tallest building in the world. It is about 828 meters tall.
+
+Q: What is the fastest car?
+A: The fastest production car title changes often. Bugatti models have reached over 400 kilometers per hour.
+
+Q: What is the biggest fish?
+A: The whale shark is the biggest fish in the world. It eats tiny plankton and is harmless to people.
+
+Q: How long can a giraffe's tongue be?
+A: A giraffe's tongue can be about 45 to 50 centimeters long. It is dark blue-purple and very handy for grabbing leaves.
+
+Q: How tall is a giraffe?
+A: Giraffes can be about 4.5 to 5.5 meters tall. Males are usually taller than females.
+
+Q: What do giraffes eat?
+A: Giraffes eat leaves, mostly from acacia trees. Their long necks and tongues help them reach the tastiest leaves.
+
+Q: How fast can a giraffe run?
+A: A giraffe can run about 55 to 60 kilometers per hour. It is faster than it looks.
+
+Q: Why are flamingos pink?
+A: Flamingos are pink because they eat shrimp and algae with natural pink pigments.
+
+Q: What is the fastest bird?
+A: The peregrine falcon is the fastest bird and the fastest animal in the sky. It can dive faster than 300 kilometers per hour.
+
+Q: What is the largest bird?
+A: The ostrich is the largest bird in the world. It cannot fly, but it can run very fast.
+
+Q: What is the smallest bird?
+A: The bee hummingbird is the smallest bird in the world. It is only about 5 to 6 centimeters long.
+
+Q: What is the biggest reptile?
+A: The saltwater crocodile is the largest living reptile.
+
+Q: What is the most venomous snake?
+A: The inland taipan is often called the most venomous snake in the world. It lives in Australia.
+
+Q: How long do elephants live?
+A: Elephants can live about 60 to 70 years. They are very social and live in family groups.
+
+Q: What is a group of lions called?
+A: A group of lions is called a pride. A group of crows is called a murder.
+
+Q: What is a group of giraffes called?
+A: A group of giraffes is called a tower. That is fitting.
+
+Q: What is a pun?
+A: A pun is a joke that plays with words that sound the same or have two meanings. Like the popcorn joke.
+
+Q: Tell me a math joke.
+A: Why was the math book sad? It had too many problems.
+
+Q: Tell me a science joke.
+A: Why did the scientist get a new doorbell? He wanted to win the No Bell Prize.
+
+Q: Tell me a space joke.
+A: Why did the Sun go to school? To get a little brighter.
+
+Q: Tell me a giraffe joke.
+A: Why did the giraffe win at hide and seek? Nobody could see past its neck.
+
+Q: Tell me a food joke.
+A: Why did the tomato turn red? Because it saw the salad dressing.
+
+Q: Tell me a pirate joke.
+A: What is a pirate's favorite letter? You would think it is R, but it is actually the C.
