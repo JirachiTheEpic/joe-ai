@@ -332,6 +332,22 @@ button {
   background: rgba(0, 0, 0, 0.12);
 }
 
+.art {
+  max-width: 420px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #0b0907;
+  line-height: 0;
+}
+
+.art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .error-bubble {
   background: rgba(255, 122, 107, 0.1);
   border: 1px solid rgba(255, 122, 107, 0.35);

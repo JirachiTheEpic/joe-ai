@@ -1,4 +1,5 @@
 import { JoeModelCore } from "./joe.js";
+import { parseDrawRequest, drawPicture } from "./art.js";
 
 const STORAGE_KEY = "joe-ai-chat-v1";
 
@@ -35,6 +36,18 @@ function loadHistory() {
           typeof m.content === "string" &&
           m.content.trim(),
       )
+      .map((m) => {
+        const kept = { role: m.role, content: m.content };
+        if (
+          typeof m.image === "string" &&
+          m.image.startsWith("<svg") &&
+          m.image.length < 200000
+        ) {
+          kept.image = m.image;
+          kept.alt = typeof m.alt === "string" ? m.alt.slice(0, 200) : "";
+        }
+        return kept;
+      })
       .slice(-60);
   } catch {
     return [];
@@ -124,7 +137,7 @@ function makeAvatar() {
   return avatar;
 }
 
-function messageRow(role, content) {
+function messageRow(role, content, image, alt) {
   const row = document.createElement("div");
   row.className = `row ${role}`;
 
@@ -133,6 +146,17 @@ function messageRow(role, content) {
   const bubble = document.createElement("div");
   bubble.className = "bubble";
   bubble.innerHTML = formatMessage(content);
+
+  // Pictures come only from our own painter (public/art.js).
+  if (typeof image === "string" && image.startsWith("<svg")) {
+    const art = document.createElement("div");
+    art.className = "art";
+    art.setAttribute("role", "img");
+    art.setAttribute("aria-label", alt || "Joe's drawing");
+    art.innerHTML = image;
+    bubble.prepend(art);
+  }
+
   row.appendChild(bubble);
 
   return row;
@@ -148,7 +172,7 @@ function render() {
 
   const frag = document.createDocumentFragment();
   for (const m of messages) {
-    frag.appendChild(messageRow(m.role, m.content));
+    frag.appendChild(messageRow(m.role, m.content, m.image, m.alt));
   }
   els.messages.appendChild(frag);
   scrollToBottom();
@@ -299,6 +323,27 @@ async function sendMessage(text) {
 
   try {
     await sleep(350);
+
+    const drawReq = parseDrawRequest(content);
+    if (drawReq) {
+      const art = drawPicture(drawReq.prompt);
+      const idea = drawReq.prompt === "something silly" ? "something silly" : `"${drawReq.prompt}"`;
+      const reply = art.known
+        ? `Here is your picture of ${art.title}. I drew it myself with code, right here in your browser.`
+        : `I do not know how to draw ${idea} yet, so here is a silly doodle of it. Ask me to draw Tow Mater, a giraffe plushie, popcorn, Joe, Starry, a rocket or a cat.`;
+
+      hideTyping();
+      messages.push({
+        role: "assistant",
+        content: reply,
+        image: art.svg,
+        alt: `Joe's drawing of ${drawReq.prompt}`,
+      });
+      saveHistory();
+      render();
+      return;
+    }
+
     if (!joe) throw new Error("Joe is still loading. Wait a second and try again.");
 
     const result = joe.reply(content);
