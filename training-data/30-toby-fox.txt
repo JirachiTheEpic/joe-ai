@@ -1,0 +1,147 @@
+Q: Who is Toby Fox?
+A: Toby Fox is an American indie game developer and composer. His full name is Robert F. Fox, and he was born on October 11, 1991. He made Undertale and Deltarune, and his in-game avatar is the Annoying Dog.
+
+Q: What is Toby Fox known for?
+A: Toby Fox is known for Undertale and Deltarune. His games have funny writing, meta stories, turn-based fights with bullet-hell dodging, and famous soundtracks with leitmotifs. A leitmotif is a short music theme that stands for a character or idea.
+
+Q: What is Undertale?
+A: Undertale is an indie role-playing game made by Toby Fox, and it came out in 2015. It started from a 2013 Kickstarter, and Temmie Chang was the lead artist. It was made in GameMaker on PC and later came out on PlayStation, Nintendo Switch and Xbox.
+
+Q: What is the story of Undertale?
+A: In Undertale you play as a human child who falls into the Underground, a realm under a mountain where monsters were banished after a war with humans. You try to reach the barrier and get home, or you decide the fate of the monsters.
+
+Q: How does Undertale work?
+A: In Undertale you can fight or spare every enemy. You use ACT commands to learn what an enemy wants, then choose MERCY to spare them. In enemy turns your soul, a small red heart, moves in a box to dodge bullet-hell attacks.
+
+Q: What inspired Undertale?
+A: Undertale's bullet-hell fights were inspired by Touhou Project and the Mother and EarthBound games. It also has a meta story that remembers your save files and resets.
+
+Q: Does Undertale remember resets?
+A: Yes. Undertale is a meta game. It tracks what you do across saves and resets, and some characters remember things you did even after you reload an old save.
+
+Q: What are the routes in Undertale?
+A: Undertale has three main routes: the Neutral Route, the True Pacifist Route and the Genocide Route. The ending changes based on who you spare and who you kill.
+
+Q: What is the Neutral Route?
+A: The Neutral Route is the default ending of Undertale. It changes depending on which main characters you spare or kill.
+
+Q: What is the True Pacifist Route?
+A: The True Pacifist Route is the best ending of Undertale. You get it by killing no monsters and befriending the key characters. It unlocks the true backstory and the happiest ending.
+
+Q: What is the Genocide Route?
+A: The Genocide Route is when you kill every monster in every area of Undertale. The game turns into a dark meta-horror story, with very hard boss fights against Undyne the Undying and Sans.
+
+Q: Who is Frisk?
+A: Frisk is the main character of Undertale. Frisk is a quiet human child with a red soul who falls into the Underground.
+
+Q: Who is Flowey?
+A: Flowey is a talking flower and the first character you meet in Undertale. He says "In this world, it's kill or be killed." His true form is Asriel Dreemurr.
+
+Q: Who is Toriel?
+A: Toriel is a goat monster and the caretaker of the Ruins in Undertale. She is like a mother to the fallen child, teaches you how to spare monsters and bakes butterscotch cinnamon pie.
+
+Q: Who is Sans?
+A: Sans is a short skeleton in a blue hoodie from Undertale. He loves puns, drinks ketchup, is lazy and is very strong. He is the final boss of the Genocide Route, where his theme song is Megalovania. He is Papyrus's brother.
+
+Q: Who is Papyrus?
+A: Papyrus is a tall skeleton from Undertale and Sans's brother. He wants to join the Royal Guard, makes bad spaghetti and says "NYEH HEH HEH." He becomes your friend.
+
+Q: Who is Undyne?
+A: Undyne is a fish warrior and the captain of the Royal Guard in Undertale. She is loud, brave and loves to fight, and in the Genocide Route she becomes Undyne the Undying. She is friends with Alphys.
+
+Q: Who is Alphys?
+A: Alphys is a shy yellow lizard and the royal scientist in Undertale. She loves anime and built the robot Mettaton.
+
+Q: Who is Mettaton?
+A: Mettaton is a robot TV star from Undertale. He was built by Alphys and loves being on camera. His true form is Mettaton EX, and he says "OH YES!"
+
+Q: Who is Asgore?
+A: Asgore is the king of the monsters in Undertale. He is a big goat monster with a trident, and he needs seven human souls to break the barrier. He is also Asriel's father.
+
+Q: Who is Asriel Dreemurr?
+A: Asriel Dreemurr is the son of Asgore and Toriel in Undertale. He became Flowey after a terrible accident. He is the final boss of the True Pacifist Route.
+
+Q: Who is Chara?
+A: Chara is the first human who fell into the Underground in Undertale. Chara appears in the Genocide Route and is called the demon that comes when you call its name. Chara was Asriel's best friend.
+
+Q: Who is W.D. Gaster?
+A: W.D. Gaster is a hidden character in Undertale. He was the royal scientist before Alphys, and he fell into his own creation and was scattered across time and space. You can only find him through secrets.
+
+Q: What is Megalovania?
+A: Megalovania is Toby Fox's most famous song, and it plays during the Sans fight in Undertale. It first appeared in his 2008 EarthBound Halloween Hack and was used again in Homestuck.
+
+Q: What is the EarthBound Halloween Hack?
+A: The EarthBound Halloween Hack is a ROM hack of the SNES game EarthBound that Toby Fox made in 2008 for the Starmen.net Halloween Funfest. It is dark, hard and edgy, and it was his first widely known project. You play as a bounty hunter named Varik, who is hired by Dr. Andonuts to destroy a monster inside the doctor's own mind.
+
+Q: What is Deltarune?
+A: Deltarune is an episodic role-playing game made by Toby Fox, planned for 7 chapters. It is an alternate universe and parallel story to Undertale, not a sequel. Deltarune is an anagram of Undertale, and it shares many characters who live completely different lives.
+
+Q: Is Deltarune Undertale 2?
+A: No. Deltarune is not Undertale 2. It is an alternate universe and parallel story, and it shares many characters from Undertale who live different lives. There are some cryptic connections between them.
+
+Q: When did Deltarune come out?
+A: Deltarune Chapter 1 came out free in 2018, and Chapter 2 came out free in 2021. Chapters 3 and 4 came out together in June 2025 as a paid release. The other chapters are still being made.
+
+Q: How many chapters of Deltarune are out?
+A: Four chapters of Deltarune are out: Chapter 1 from 2018, Chapter 2 from 2021, and Chapters 3 and 4 from June 2025. The full game is planned to have 7 chapters.
+
+Q: What is the story of Deltarune?
+A: In Deltarune you play as Kris, a quiet human teenager who lives in the monster town of Hometown. Kris and classmate Susie fall into a shadowy realm called the Dark World, where they meet the prince Ralsei. They are told they must seal the Dark Fountains to stop the Roaring.
+
+Q: What is the Dark World?
+A: The Dark World is a shadowy realm in Deltarune. Kris and Susie fall into it from Hometown, and they meet Ralsei there. Dark Fountains flow from it, and if too many open, the Roaring will happen.
+
+Q: What is the Roaring?
+A: The Roaring is the apocalypse in Deltarune. The heroes must seal the Dark Fountains to stop Titans from rising and causing the Roaring.
+
+Q: How is Deltarune different from Undertale?
+A: Deltarune has a party of three: Kris, Susie and Ralsei. It uses TP, or Tension Points, which you build by grazing enemy bullets or defending and spend on spells and healing. Early on, the game says "Your choices don't matter," because the story follows a fixed path, but your choices still change dialogue, recruits and hidden routes.
+
+Q: What is TP in Deltarune?
+A: TP means Tension Points in Deltarune. You build TP by grazing enemy bullets closely or by defending. You spend it on spells, healing and team moves.
+
+Q: What is the Snowgrave route?
+A: The Snowgrave Route is a hidden dark route in Deltarune Chapter 2. The player manipulates Noelle into freezing enemies with ice magic, and it echoes the Genocide Route from Undertale. Some fans call it the Weird Route.
+
+Q: Who is Kris?
+A: Kris is the quiet human teenager you play as in Deltarune. Kris lives in Hometown, falls into the Dark World with Susie and works with Ralsei to seal the Dark Fountains.
+
+Q: Who is Susie?
+A: Susie is a purple monster girl and Kris's classmate in Deltarune. She starts out as a tough bully, then falls into the Dark World with Kris and becomes a strong fighter and a loyal friend.
+
+Q: Who is Ralsei?
+A: Ralsei is a kind fluffy goat prince from the Dark World in Deltarune. He wears a green robe and a pointed hat, heals the party and wants everyone to get along.
+
+Q: Who is Lancer?
+A: Lancer is the King's son in Deltarune Chapter 1. He is a funny little spade-faced villain who becomes friends with Kris and Susie. He likes spades and rides a bike.
+
+Q: Who is Noelle?
+A: Noelle is a shy reindeer girl and a classmate of Kris in Deltarune. She has ice magic. In the hidden Snowgrave Route, the player manipulates her into freezing enemies.
+
+Q: Who is Jevil?
+A: Jevil is a secret boss in Deltarune Chapter 1. He is a jester who thinks life is a game and shouts "CHAOS, CHAOS!" His battle music is "The World Revolving."
+
+Q: Who is Spamton?
+A: Spamton G. Spamton is a secret boss in Deltarune Chapter 2. He is a weird puppet salesman who talks in ads and glitches, and he shouts "NOW'S YOUR CHANCE TO BE A BIG SHOT!" and "I'm a [Hyperlink Blocked]."
+
+Q: Who is Tenna?
+A: Tenna is a character who appears in Deltarune Chapter 3.
+
+Q: Who is the Annoying Dog?
+A: The Annoying Dog is a small white dog that is Toby Fox's in-game avatar. It shows up in Undertale and Deltarune as a running joke, and it likes to steal important things.
+
+Q: Who is Temmie Chang?
+A: Temmie Chang is an artist and game maker. She was the lead artist on Undertale, where the character Temmie is named after her. She also worked on Deltarune, and she made Escaped Chasm and Dweller's Empty Path.
+
+Q: What music did Toby Fox make for other games?
+A: Toby Fox composed dozens of tracks for the webcomic Homestuck from 2009 to 2016. He also made music for Pokemon Sword and Shield, including the Battle Tower theme, and for Pokemon Scarlet and Violet, including the Tera Raid Battle theme. He contributed to other indie games like YIIK, Little Town Hero, Hiveswap and Omori.
+
+Q: What is Undertale about?
+A: Undertale is about a human child who falls into the Underground, where monsters live under a mountain. You can fight or befriend the monsters, and your choices change the ending.
+
+Q: What is Deltarune about?
+A: Deltarune is about Kris, a teen from Hometown who falls into the Dark World with Susie. With the prince Ralsei, they must seal the Dark Fountains to stop the Roaring.
+
+Toby Fox is an American indie game developer and composer, born on October 11, 1991. He made Undertale and Deltarune, and his avatar is the Annoying Dog. His games are known for funny writing, meta stories and famous music.
+
+Undertale came out in 2015. You can fight or spare every enemy, and the game remembers your saves and resets. Its routes are Neutral, True Pacifist and Genocide. Deltarune is a parallel story planned for 7 chapters, and 4 chapters are out. Toby Fox also made music for Homestuck and Pokemon.
