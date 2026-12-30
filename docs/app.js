@@ -333,7 +333,7 @@ async function sendMessage(text) {
         ? hasKrys
           ? `Here is your picture of ${art.title}. I put Krys in the scene. The Krys art is the one you gave me; the rest is drawn by me with code.`
           : `Here is your picture of ${art.title}. I drew it myself with code, right here in your browser.`
-        : `I do not know how to draw ${idea} yet, so here is a silly doodle of it. Ask me to draw Tow Mater, Krys, a giraffe plushie, popcorn, Joe, Starry, a rocket or a cat.`;
+        : `I do not know how to draw ${idea} yet, so here is a silly doodle of it. Ask me to draw Tow Mater, Krys, a lion, an elephant, a panda, a giraffe plushie, a rocket or a cat.`;
 
       hideTyping();
       messages.push({

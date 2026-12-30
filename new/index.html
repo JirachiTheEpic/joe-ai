@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joe · Neural</title>
+    <meta name="description" content="Talk with Joe (neural), a small neural network chatbot that trains in your browser." />
+    <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="avatar" aria-hidden="true"><img src="favicon.svg" alt="" width="38" height="38" /></div>
+          <div>
+            <h1>Joe</h1>
+            <p class="subtitle">
+              <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+              <span id="statusText">Loading…</span>
+            </p>
+          </div>
+        </div>
+        <div class="top-actions">
+          <a class="ghost-button" href="../" title="Back to the main Joe">Main Joe</a>
+          <button id="newChat" class="ghost-button" type="button" title="Start a new chat">
+            New chat
+          </button>
+        </div>
+      </header>
+
+      <div id="notice" class="notice" role="status" hidden></div>
+
+      <main id="chat" class="chat" aria-live="polite">
+        <section id="emptyState" class="empty">
+          <div class="avatar big" aria-hidden="true"><img src="favicon.svg" alt="" width="68" height="68" /></div>
+          <h2>Talk to Joe (neural)</h2>
+          <p id="emptyHint">Say hi. This Joe is a small neural network that trains in your browser on the training-data folder. Your chat stays in this browser.</p>
+          <div class="chips" id="chips">
+            <button type="button" class="chip">Who is Tow Mater?</button>
+            <button type="button" class="chip">What is gooning?</button>
+            <button type="button" class="chip">Who is Krys?</button>
+            <button type="button" class="chip">Draw Tow Mater</button>
+          </div>
+        </section>
+        <div id="messages" class="messages"></div>
+      </main>
+
+      <form id="composer" class="composer" autocomplete="off">
+        <label class="sr-only" for="input">Message Joe</label>
+        <textarea
+          id="input"
+          rows="1"
+          maxlength="4000"
+          placeholder="Message Joe…"
+        ></textarea>
+        <button id="send" class="send" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5" />
+            <path d="M5 12l7-7 7 7" />
+          </svg>
+        </button>
+      </form>
+      <p class="footnote" id="footnote">Joe is a local AI. He knows only what is in the training-data folder.</p>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

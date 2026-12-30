@@ -11,6 +11,7 @@ import { SYSTEM_PROMPT } from "../lib/prompt.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC_DIR = path.join(ROOT, "public");
+const NEW_DIR = path.join(ROOT, "new");
 const TRAINING_DIR = path.join(ROOT, "training-data");
 const DOCS_DIR = path.join(ROOT, "docs");
 
@@ -72,5 +73,11 @@ const bundle = [
 await writeFile(path.join(DOCS_DIR, "training-data.js"), bundle, "utf8");
 await writeFile(path.join(DOCS_DIR, ".nojekyll"), "", "utf8");
 
+// The neural version in new/ is published at docs/new/ (and keeps its own
+// training-data.js bundle up to date for local use too).
+await cp(NEW_DIR, path.join(DOCS_DIR, "new"), { recursive: true });
+await writeFile(path.join(DOCS_DIR, "new", "training-data.js"), bundle, "utf8");
+await writeFile(path.join(NEW_DIR, "training-data.js"), bundle, "utf8");
+
 const chars = files.reduce((sum, file) => sum + file.content.length, 0);
-console.log(`Built docs/: ${files.length} training file(s), ${chars} characters.`);
+console.log(`Built docs/ and docs/new/: ${files.length} training file(s), ${chars} characters.`);

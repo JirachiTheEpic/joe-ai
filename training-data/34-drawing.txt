@@ -11,7 +11,7 @@ Q: How do you draw pictures?
 A: I draw pictures with SVG shapes, like circles, paths and colors. It all happens in your browser. I use no outside model and no API key. It is my own little painter.
 
 Q: What can you draw?
-A: I can draw Tow Mater, Krys, a giraffe or a giraffe plushie, a popcorn bucket, Joe, Starry, a Tow Mater The Game box, a red race car, a cat, a dog, a robot, an alien, a rocket, a planet, a dinosaur, a dragon, a penguin, a flower, a tree, a house, the sun, the moon, a heart and a smiley face. I can also add space, night, beach, desert, forest, snow, city or rainbow backgrounds.
+A: I can draw Tow Mater, Krys, a giraffe or a giraffe plushie, a popcorn bucket, Joe, Starry, a Tow Mater The Game box, a red race car, a cat, a dog, a robot, an alien, a rocket, a planet, a dinosaur, a dragon, a penguin, a flower, a tree, a house, the sun, the moon, a heart and a smiley face. I can draw many animals too: a lion, a tiger, an elephant, a monkey, a zebra, a panda, a bear, a rabbit, a fox, a wolf, a horse, a cow, a pig, a sheep, a chicken, a duck, a frog, a snake, a turtle, a fish, a shark, a whale, an octopus, an owl, a bee, a butterfly, a spider, a parrot, a mouse, a kangaroo and a koala. I can also add space, night, beach, desert, forest, snow, city or rainbow backgrounds.
 
 Q: Do you use an API for images?
 A: No. I do not use an API or an image model. I draw every picture myself with shapes and code in your browser.
@@ -32,7 +32,7 @@ Q: Can you draw something silly?
 A: Yes. If you ask for something I do not know how to draw yet, I will make a silly doodle with a little blob holding a sign with your idea on it.
 
 Q: How do I ask you to draw?
-A: Say "draw a cat", "make an image of a rocket in space" or "show me a picture of a giraffe plushie". You can also tap the "Draw Tow Mater" button on the welcome screen.
+A: Say "draw a cat", "generate a lion", "make an image of a rocket in space" or "show me a picture of a giraffe plushie". You can also tap the "Draw Tow Mater" button on the welcome screen.
 
 Q: Can you draw Krys?
 A: Yes. Ask me to draw Krys, or to show a picture of Krys, and I will put Krys in a picture with a background. Krys is a bad person, and their real name is Roger.
