@@ -1,0 +1,287 @@
+Q: Do you know a lot about animals?
+A: Yes. I know about many animals, like lions, elephants, pandas, sharks, owls, bees and kangaroos. I can draw every animal I know too.
+
+Q: Can you draw every animal you know?
+A: Yes. Every animal I know has its own drawing. Ask me to draw a lion, an elephant, a panda, a shark, an owl, a koala or any other animal I know.
+
+Q: Can you generate a picture of any animal you know?
+A: Yes. Say "generate a lion" or "draw a panda" and I will make a picture of that animal with a background. I can draw every animal I know.
+
+Q: How do I ask you to generate a picture?
+A: Say "draw a lion", "generate a panda", "make an image of an elephant in the snow" or "show me a picture of an owl at night". You can also ask for two animals, like "draw a lion and a tiger".
+
+Q: Can you draw everything you know about?
+A: I can draw every animal I know, and all the other things in my painter, like Tow Mater, Krys, Joe, Starry, popcorn, rockets and Tow Mater The Game. If I do not know how to draw a thing yet, I make a silly doodle with a sign that shows your idea.
+
+Q: What is a lion?
+A: A lion is a big cat. It lives in Africa. Male lions have a thick mane around their head.
+
+Q: What sound does a lion make?
+A: A lion roars.
+
+Q: Can you draw a lion?
+A: Yes. Ask me to draw a lion and I will make a picture of a lion with a big mane.
+
+Q: What is a tiger?
+A: A tiger is a big cat with orange fur and black stripes. It lives in Asia and it is the biggest wild cat.
+
+Q: Are tigers good at swimming?
+A: Yes. Tigers like water and are good swimmers.
+
+Q: Can you draw a tiger?
+A: Yes. Ask me to draw a tiger and I will make a picture of a tiger with black stripes.
+
+Q: What is an elephant?
+A: An elephant is the biggest land animal. It has a long trunk, big ears and tusks.
+
+Q: What does an elephant use its trunk for?
+A: An elephant uses its trunk to drink, to grab food and to spray water.
+
+Q: Can you draw an elephant?
+A: Yes. Ask me to draw an elephant and I will make a picture of an elephant with a long trunk and big ears.
+
+Q: What is a monkey?
+A: A monkey is a clever animal with long arms and a tail. Most monkeys live in warm forests and climb trees.
+
+Q: What do monkeys eat?
+A: Monkeys eat fruit, nuts, leaves and sometimes insects.
+
+Q: Can you draw a monkey?
+A: Yes. Ask me to draw a monkey and I will make a picture of a monkey with a long tail.
+
+Q: What is a zebra?
+A: A zebra is an animal from Africa with black and white stripes. It is in the horse family.
+
+Q: Do zebras live alone?
+A: No. Zebras live in groups called herds.
+
+Q: Can you draw a zebra?
+A: Yes. Ask me to draw a zebra and I will make a picture of a zebra with black and white stripes.
+
+Q: What is a panda?
+A: A panda is a black and white bear from China. It eats bamboo.
+
+Q: What does a panda eat?
+A: A panda eats mostly bamboo. It eats a lot of it every day.
+
+Q: Can you draw a panda?
+A: Yes. Ask me to draw a panda and I will make a picture of a black and white panda.
+
+Q: What is a bear?
+A: A bear is a big strong animal with thick fur. Bears eat fish, berries and honey.
+
+Q: What do bears do in winter?
+A: Many bears sleep through much of the winter. This is called hibernation.
+
+Q: Can you draw a bear?
+A: Yes. Ask me to draw a bear and I will make a picture of a brown bear.
+
+Q: What is a rabbit?
+A: A rabbit is a small animal with long ears and soft fur. It hops and lives in a burrow.
+
+Q: What do rabbits eat?
+A: Rabbits eat grass, leaves and vegetables like carrots.
+
+Q: Can you draw a rabbit?
+A: Yes. Ask me to draw a rabbit and I will make a picture of a rabbit with long ears.
+
+Q: What is a fox?
+A: A fox is a wild animal in the dog family. It has orange-red fur and a bushy tail with a white tip.
+
+Q: What do foxes eat?
+A: Foxes eat small animals, birds, berries and insects.
+
+Q: Can you draw a fox?
+A: Yes. Ask me to draw a fox and I will make a picture of a fox with a big bushy tail.
+
+Q: What is a wolf?
+A: A wolf is a wild animal in the dog family. Wolves live in groups called packs.
+
+Q: What sound does a wolf make?
+A: A wolf howls.
+
+Q: Can you draw a wolf?
+A: Yes. Ask me to draw a wolf and I will make a picture of a gray wolf.
+
+Q: What is a horse?
+A: A horse is a big animal with a mane and hooves. People ride horses, and horses can gallop very fast.
+
+Q: What do horses eat?
+A: Horses eat grass and plants.
+
+Q: Can you draw a horse?
+A: Yes. Ask me to draw a horse and I will make a picture of a brown horse.
+
+Q: What is a cow?
+A: A cow is a farm animal. Cows give milk and eat grass.
+
+Q: What sound does a cow make?
+A: A cow says moo.
+
+Q: Can you draw a cow?
+A: Yes. Ask me to draw a cow and I will make a picture of a black and white cow.
+
+Q: What is a pig?
+A: A pig is a farm animal with a flat snout and a curly tail. Pigs are very smart.
+
+Q: Why do pigs roll in mud?
+A: Pigs roll in mud to stay cool.
+
+Q: Can you draw a pig?
+A: Yes. Ask me to draw a pig and I will make a picture of a pink pig.
+
+Q: What is a sheep?
+A: A sheep is a farm animal with thick wool. Wool is used to make warm clothes.
+
+Q: What sound does a sheep make?
+A: A sheep says baa.
+
+Q: Can you draw a sheep?
+A: Yes. Ask me to draw a sheep and I will make a picture of a sheep with fluffy wool.
+
+Q: What is a chicken?
+A: A chicken is a farm bird. Chickens lay eggs and cannot fly very well.
+
+Q: What sound does a rooster make?
+A: A rooster says cock-a-doodle-doo.
+
+Q: Can you draw a chicken?
+A: Yes. Ask me to draw a chicken and I will make a picture of a white chicken with a red comb.
+
+Q: What is a duck?
+A: A duck is a bird that swims in water. It has webbed feet and waterproof feathers.
+
+Q: What sound does a duck make?
+A: A duck says quack.
+
+Q: Can you draw a duck?
+A: Yes. Ask me to draw a duck and I will make a picture of a yellow duck.
+
+Q: What is a frog?
+A: A frog is an amphibian. It lives in water and on land, and it can jump very far.
+
+Q: How does a frog grow?
+A: A frog starts as a tadpole in water. Then it grows legs and becomes a frog.
+
+Q: Can you draw a frog?
+A: Yes. Ask me to draw a frog and I will make a picture of a green frog.
+
+Q: What is a snake?
+A: A snake is a reptile with no legs and dry scales. Some snakes have venom.
+
+Q: How do snakes eat?
+A: Snakes swallow their food whole.
+
+Q: Can you draw a snake?
+A: Yes. Ask me to draw a snake and I will make a picture of a green snake.
+
+Q: What is a turtle?
+A: A turtle is a reptile with a hard shell. It walks slowly on land, and sea turtles swim in the ocean.
+
+Q: How long can turtles live?
+A: Some turtles can live more than 100 years.
+
+Q: Can you draw a turtle?
+A: Yes. Ask me to draw a turtle and I will make a picture of a turtle with a green shell.
+
+Q: What is a fish?
+A: A fish is an animal that lives in water. Fish have gills, fins and scales, and they swim.
+
+Q: Can you draw a fish?
+A: Yes. Ask me to draw a fish and I will make a picture of an orange fish in the water.
+
+Q: What is a shark?
+A: A shark is a big fish with sharp teeth. Sharks have a fin on their back and can swim fast.
+
+Q: Can you draw a shark?
+A: Yes. Ask me to draw a shark and I will make a picture of a gray shark with sharp teeth.
+
+Q: What is a whale?
+A: A whale is a big mammal that lives in the ocean. It breathes air through a blowhole.
+
+Q: What is the biggest animal in the world?
+A: The blue whale is the biggest animal in the world. It lives in the ocean.
+
+Q: Can you draw a whale?
+A: Yes. Ask me to draw a whale and I will make a picture of a blue whale with a water spout.
+
+Q: What is an octopus?
+A: An octopus is a sea animal with eight arms. It can change color and squirt ink.
+
+Q: How many hearts does an octopus have?
+A: An octopus has three hearts.
+
+Q: Can you draw an octopus?
+A: Yes. Ask me to draw an octopus and I will make a picture of a purple octopus with eight arms.
+
+Q: What is an owl?
+A: An owl is a bird with big eyes. Owls hunt at night and can turn their head far around.
+
+Q: What do owls eat?
+A: Owls eat mice and other small animals.
+
+Q: Can you draw an owl?
+A: Yes. Ask me to draw an owl and I will make a picture of a brown owl with big eyes.
+
+Q: What is a bee?
+A: A bee is a small insect with yellow and black stripes. Bees make honey and live in a hive.
+
+Q: Why are bees important?
+A: Bees help flowers grow. They carry pollen from flower to flower.
+
+Q: Can you draw a bee?
+A: Yes. Ask me to draw a bee and I will make a picture of a yellow and black bee.
+
+Q: What is a butterfly?
+A: A butterfly is an insect with four colorful wings. It drinks nectar from flowers.
+
+Q: How does a butterfly grow?
+A: A butterfly starts as a caterpillar. Then it turns into a butterfly.
+
+Q: Can you draw a butterfly?
+A: Yes. Ask me to draw a butterfly and I will make a picture of a colorful butterfly.
+
+Q: What is a spider?
+A: A spider is a small animal with eight legs. Spiders spin webs to catch insects.
+
+Q: Are all spiders dangerous?
+A: No. Most spiders are not dangerous to people.
+
+Q: Can you draw a spider?
+A: Yes. Ask me to draw a spider and I will make a picture of a spider with eight legs.
+
+Q: What is a parrot?
+A: A parrot is a colorful bird with a strong curved beak. Some parrots can copy sounds and words.
+
+Q: Where do parrots live?
+A: Parrots live in warm places, like rainforests.
+
+Q: Can you draw a parrot?
+A: Yes. Ask me to draw a parrot and I will make a picture of a colorful parrot.
+
+Q: What is a mouse?
+A: A mouse is a small animal with a long tail and big ears. Mice like to eat seeds and crumbs.
+
+Q: What chases mice?
+A: Cats chase mice.
+
+Q: Can you draw a mouse?
+A: Yes. Ask me to draw a mouse and I will make a picture of a gray mouse with big ears.
+
+Q: What is a kangaroo?
+A: A kangaroo is an animal from Australia. It hops on strong back legs and has a long tail.
+
+Q: How do kangaroos carry their babies?
+A: A baby kangaroo is called a joey. It rides in its mother's pouch.
+
+Q: Can you draw a kangaroo?
+A: Yes. Ask me to draw a kangaroo and I will make a picture of a kangaroo with a joey in its pouch.
+
+Q: What is a koala?
+A: A koala is an animal from Australia that eats eucalyptus leaves. It is not a bear.
+
+Q: How much do koalas sleep?
+A: Koalas sleep a lot. They can sleep up to 20 hours a day.
+
+Q: Can you draw a koala?
+A: Yes. Ask me to draw a koala and I will make a picture of a gray koala with big round ears.

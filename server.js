@@ -7,6 +7,7 @@ import { SYSTEM_PROMPT } from "./lib/prompt.js";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.join(ROOT, "public");
+const NEW_DIR = path.join(ROOT, "new");
 const TRAINING_DIR = path.join(ROOT, "training-data");
 const PORT = Number(process.env.PORT) || 3000;
 
@@ -123,15 +124,20 @@ function readBody(req) {
 }
 
 async function serveStatic(req, res, pathname) {
+  let baseDir = PUBLIC_DIR;
   let rel = pathname === "/" ? "/index.html" : pathname;
+  if (pathname === "/new" || pathname.startsWith("/new/")) {
+    baseDir = NEW_DIR;
+    rel = pathname === "/new" || pathname === "/new/" ? "/index.html" : pathname.slice("/new".length);
+  }
   try {
     rel = decodeURIComponent(rel);
   } catch {
     throw new HttpError(400, "Bad path.");
   }
 
-  const filePath = path.normalize(path.join(PUBLIC_DIR, rel));
-  if (filePath !== PUBLIC_DIR && !filePath.startsWith(PUBLIC_DIR + path.sep)) {
+  const filePath = path.normalize(path.join(baseDir, rel));
+  if (filePath !== baseDir && !filePath.startsWith(baseDir + path.sep)) {
     throw new HttpError(403, "Forbidden.");
   }
 
