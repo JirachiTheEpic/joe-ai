@@ -14,10 +14,10 @@
  */
 import { JoeModelCore, NO_DATA_MESSAGE } from "./joe.js";
 
-const DIM = 16;
-const HID = 32;
-const EPOCHS = 14;
-const NEG = 5;
+const DIM = 24;
+const HID = 48;
+const EPOCHS = 18;
+const NEG = 6;
 const LR = 0.12;
 const TEMP = 0.12;
 const MAX_WORDS = 5000;

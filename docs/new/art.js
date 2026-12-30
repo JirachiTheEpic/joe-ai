@@ -1030,6 +1030,500 @@ function koala() {
   </g>`;
 }
 
+function hippo() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="0" cy="46" rx="64" ry="48" fill="#9a8fb5"/>
+    <ellipse cx="0" cy="58" rx="38" ry="30" fill="#c3b8da" stroke="none"/>
+    <rect x="-42" y="82" width="24" height="16" rx="8" fill="#8a7fa5"/><rect x="18" y="82" width="24" height="16" rx="8" fill="#8a7fa5"/>
+    <circle cx="-30" cy="-24" r="10" fill="#9a8fb5"/><circle cx="30" cy="-24" r="10" fill="#9a8fb5"/>
+    <ellipse cx="0" cy="-28" rx="52" ry="40" fill="#9a8fb5"/>
+    <ellipse cx="0" cy="-8" rx="40" ry="26" fill="#e6bfc9"/>
+    <circle cx="-24" cy="-24" r="5.5" fill="#2b1c10" stroke="none"/><circle cx="24" cy="-24" r="5.5" fill="#2b1c10" stroke="none"/>
+    <ellipse cx="-14" cy="-6" rx="5" ry="7" fill="#2b1c10" stroke="none"/><ellipse cx="14" cy="-6" rx="5" ry="7" fill="#2b1c10" stroke="none"/>
+    <path d="M-2 -34 l4 16 m0 -16 l4 0" fill="none" stroke-width="2" stroke-linecap="round"/>
+  </g>`;
+}
+
+function rhino() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="0" cy="46" rx="62" ry="48" fill="#9aa3b2"/>
+    <rect x="-42" y="82" width="24" height="18" rx="8" fill="#8a93a2"/><rect x="18" y="82" width="24" height="18" rx="8" fill="#8a93a2"/>
+    <ellipse cx="-24" cy="-52" rx="40" ry="34" fill="#9aa3b2"/>
+    <circle cx="-48" cy="-76" r="12" fill="#9aa3b2"/><circle cx="-6" cy="-80" r="12" fill="#9aa3b2"/>
+    <path d="M-56 -56 q-14 -4 -22 -22 q18 4 26 14 z" fill="#e8ebf2"/>
+    <path d="M-38 -74 q-2 -22 -6 -34 q10 10 14 30 z" fill="#e8ebf2"/>
+    <circle cx="-44" cy="-54" r="5" fill="#2b1c10" stroke="none"/>
+    <path d="M-64 -42 q8 6 18 2" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+  </g>`;
+}
+
+function camel() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M-42 12 q8 -30 24 0 q8 -30 24 0" fill="#d9a75f"/>
+    <ellipse cx="8" cy="34" rx="56" ry="34" fill="#d9a75f"/>
+    <rect x="-34" y="60" width="15" height="32" rx="6" fill="#c9944c"/><rect x="-8" y="62" width="15" height="30" rx="6" fill="#c9944c"/>
+    <rect x="24" y="62" width="15" height="30" rx="6" fill="#c9944c"/><rect x="46" y="60" width="15" height="32" rx="6" fill="#c9944c"/>
+    <path d="M-38 32 q-18 -10 -20 -44 q-2 -18 14 -18" fill="none" stroke-width="22" stroke-linecap="round"/>
+    <path d="M-38 32 q-18 -10 -20 -44 q-2 -18 14 -18" fill="none" stroke="#d9a75f" stroke-width="16" stroke-linecap="round"/>
+    <ellipse cx="-48" cy="-46" rx="28" ry="19" fill="#d9a75f"/>
+    <circle cx="-66" cy="-40" r="4" fill="#8a5a2b" stroke="none"/>
+    <circle cx="-52" cy="-52" r="5" fill="#2b1c10" stroke="none"/><circle cx="-50" cy="-54" r="1.8" fill="#fff" stroke="none"/>
+    <path d="M-66 -62 l-6 -12 M-40 -62 l4 -12" fill="none" stroke-width="4" stroke-linecap="round"/>
+  </g>`;
+}
+
+function gorilla() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="0" cy="38" rx="54" ry="50" fill="#3a3d46"/>
+    <ellipse cx="0" cy="44" rx="34" ry="38" fill="#555963" stroke="none"/>
+    <ellipse cx="-50" cy="54" rx="16" ry="36" fill="#3a3d46" transform="rotate(14 -50 54)"/>
+    <ellipse cx="50" cy="54" rx="16" ry="36" fill="#3a3d46" transform="rotate(-14 50 54)"/>
+    <circle cx="-40" cy="-70" r="14" fill="#3a3d46"/><circle cx="40" cy="-70" r="14" fill="#3a3d46"/>
+    <circle cx="0" cy="-42" r="44" fill="#3a3d46"/>
+    <ellipse cx="0" cy="-24" rx="26" ry="22" fill="#9a8f86"/>
+    <circle cx="-16" cy="-52" r="5.5" fill="#fff" stroke="none"/><circle cx="16" cy="-52" r="5.5" fill="#fff" stroke="none"/>
+    <circle cx="-16" cy="-52" r="2.8" fill="#2b1c10" stroke="none"/><circle cx="16" cy="-52" r="2.8" fill="#2b1c10" stroke="none"/>
+    <path d="M-14 -24 h28" fill="none" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="0" cy="-12" rx="14" ry="6" fill="#2b1c10" stroke="none"/>
+  </g>`;
+}
+
+function deer() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M50 40 q30 -4 26 -32" fill="none" stroke="#b57b45" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="76" cy="6" r="8" fill="#fff8ee"/>
+    <rect x="-38" y="60" width="13" height="34" rx="6" fill="#b57b45"/><rect x="-16" y="62" width="13" height="32" rx="6" fill="#a36c3a"/>
+    <rect x="20" y="60" width="13" height="34" rx="6" fill="#b57b45"/><rect x="42" y="62" width="13" height="32" rx="6" fill="#a36c3a"/>
+    <rect x="-40" y="88" width="18" height="9" rx="4" fill="#2b1c10"/><rect x="18" y="88" width="18" height="9" rx="4" fill="#2b1c10"/>
+    <ellipse cx="8" cy="38" rx="52" ry="36" fill="#b57b45"/>
+    <ellipse cx="22" cy="42" rx="16" ry="12" fill="#fff8ee" stroke="none"/><ellipse cx="-12" cy="46" rx="12" ry="9" fill="#fff8ee" stroke="none"/>
+    <g fill="none" stroke="#6b4423" stroke-width="6" stroke-linecap="round">
+      <path d="M-40 -84 l-8 -22 M-46 -96 l-16 -8 M-42 -80 l-2 -22"/>
+      <path d="M-14 -84 l8 -22 M-8 -96 l16 -8 M-18 -80 l2 -22"/>
+    </g>
+    <ellipse cx="-26" cy="-48" rx="26" ry="24" fill="#b57b45"/>
+    <ellipse cx="-48" cy="-30" rx="14" ry="11" fill="#fff8ee"/>
+    <circle cx="-56" cy="-32" r="3" fill="#2b1c10" stroke="none"/>
+    <circle cx="-26" cy="-56" r="5" fill="#2b1c10" stroke="none"/><circle cx="-24" cy="-58" r="1.8" fill="#fff" stroke="none"/>
+    <path d="M-44 -78 l-4 -22 l14 12 z M-12 -78 l4 -22 l-14 12 z" fill="#b57b45"/>
+  </g>`;
+}
+
+function squirrel() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M34 48 q56 0 48 -62 q-4 -26 -28 -22 q-18 4 -14 24 q4 16 18 14" fill="#c96f2e"/>
+    <ellipse cx="0" cy="46" rx="40" ry="44" fill="#c96f2e"/>
+    <ellipse cx="0" cy="52" rx="24" ry="30" fill="#f6e3c5" stroke="none"/>
+    <ellipse cx="-28" cy="28" rx="9" ry="18" fill="#c96f2e" transform="rotate(18 -28 28)"/><ellipse cx="28" cy="28" rx="9" ry="18" fill="#c96f2e" transform="rotate(-18 28 28)"/>
+    <ellipse cx="-22" cy="90" rx="16" ry="9" fill="#a85a20"/><ellipse cx="22" cy="90" rx="16" ry="9" fill="#a85a20"/>
+    <ellipse cx="0" cy="-46" rx="36" ry="32" fill="#c96f2e"/>
+    <ellipse cx="0" cy="-30" rx="20" ry="15" fill="#f6e3c5"/>
+    <circle cx="-14" cy="-54" r="5.5" fill="#2b1c10" stroke="none"/><circle cx="14" cy="-54" r="5.5" fill="#2b1c10" stroke="none"/>
+    <circle cx="-12" cy="-56" r="2" fill="#fff" stroke="none"/><circle cx="16" cy="-56" r="2" fill="#fff" stroke="none"/>
+    <ellipse cx="0" cy="-38" rx="5.5" ry="4" fill="#2b1c10" stroke="none"/>
+    <path d="M0 -34 v4 M0 -30 q-7 6 -12 0 M0 -30 q7 6 12 0" fill="none" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-8" rx="12" ry="14" fill="#c96f2e"/>
+  </g>`;
+}
+
+function hedgehog() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M-56 24 L-66 -10 L-40 -4 L-44 -36 L-20 -16 L-16 -48 L4 -20 L12 -50 L26 -18 L42 -42 L44 -8 L64 -18 L52 20 Z" fill="#7a5a3a"/>
+    <ellipse cx="0" cy="42" rx="62" ry="38" fill="#c99a6a"/>
+    <ellipse cx="0" cy="52" rx="38" ry="26" fill="#f1d3a8" stroke="none"/>
+    <ellipse cx="0" cy="88" rx="46" ry="9" fill="#8a5a30"/>
+    <ellipse cx="54" cy="44" rx="26" ry="20" fill="#f1d3a8"/>
+    <ellipse cx="80" cy="46" rx="8" ry="6" fill="#2b1c10" stroke="none"/>
+    <circle cx="58" cy="32" r="5" fill="#2b1c10" stroke="none"/><circle cx="60" cy="30" r="1.8" fill="#fff" stroke="none"/>
+    <circle cx="50" cy="-2" r="9" fill="#c99a6a"/><circle cx="68" cy="6" r="8" fill="#c99a6a"/>
+    <path d="M58 50 q6 5 12 0" fill="none" stroke-width="2.4" stroke-linecap="round"/>
+  </g>`;
+}
+
+function bat() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M-14 0 Q-52 -44 -92 -20 Q-70 -16 -66 -2 Q-46 -10 -38 8 Z" fill="#3a3346"/>
+    <path d="M14 0 Q52 -44 92 -20 Q70 -16 66 -2 Q46 -10 38 8 Z" fill="#3a3346"/>
+    <path d="M-14 6 Q-40 30 -62 22 Q-40 40 -14 24 Z" fill="#2b2536"/>
+    <path d="M14 6 Q40 30 62 22 Q40 40 14 24 Z" fill="#2b2536"/>
+    <ellipse cx="0" cy="4" rx="20" ry="28" fill="#3a3346"/>
+    <circle cx="-11" cy="-10" r="6" fill="#ffd23f" stroke="none"/><circle cx="11" cy="-10" r="6" fill="#ffd23f" stroke="none"/>
+    <circle cx="-11" cy="-10" r="2.6" fill="#2b1c10" stroke="none"/><circle cx="11" cy="-10" r="2.6" fill="#2b1c10" stroke="none"/>
+    <ellipse cx="0" cy="6" rx="4" ry="3" fill="#ff8fa3" stroke="none"/>
+    <path d="M-7 14 l3 5 l4 -5 l4 5 l3 -5" fill="#ffffff" stroke-width="2"/>
+    <path d="M-12 -28 l-4 -14 l12 10 z M12 -28 l4 -14 l-12 10 z" fill="#3a3346"/>
+  </g>`;
+}
+
+function seal() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M40 68 q34 -4 42 -26 q8 20 -6 34 q-14 10 -36 8 z" fill="#8a94a3"/>
+    <ellipse cx="0" cy="42" rx="62" ry="46" fill="#9aa3b2"/>
+    <ellipse cx="-2" cy="54" rx="38" ry="30" fill="#dfe5ec" stroke="none"/>
+    <ellipse cx="-42" cy="74" rx="16" ry="10" fill="#8a94a3" transform="rotate(30 -42 74)"/>
+    <ellipse cx="26" cy="80" rx="16" ry="10" fill="#8a94a3" transform="rotate(-20 26 80)"/>
+    <circle cx="-30" cy="-42" r="34" fill="#9aa3b2"/>
+    <circle cx="-50" cy="-48" r="6" fill="#2b1c10" stroke="none"/><circle cx="-10" cy="-48" r="6" fill="#2b1c10" stroke="none"/>
+    <circle cx="-48" cy="-50" r="2" fill="#fff" stroke="none"/><circle cx="-8" cy="-50" r="2" fill="#fff" stroke="none"/>
+    <ellipse cx="-30" cy="-28" rx="18" ry="12" fill="#dfe5ec"/>
+    <ellipse cx="-40" cy="-30" rx="4" ry="3" fill="#2b1c10" stroke="none"/><ellipse cx="-20" cy="-30" rx="4" ry="3" fill="#2b1c10" stroke="none"/>
+    <path d="M-40 -18 h20 M-34 -18 l-3 10 M-26 -18 l0 12" fill="none" stroke-width="2" stroke-linecap="round"/>
+  </g>`;
+}
+
+function dolphin() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M-90 -4 Q-46 -50 30 -34 Q72 -22 96 -46 Q86 -16 74 0 Q86 16 96 46 Q70 22 30 36 Q-46 52 -90 -4 Z" fill="#7fb6e0"/>
+    <path d="M-86 0 Q-44 30 30 24 Q62 18 80 6" fill="none" stroke="#dff3ff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M2 -36 L8 -80 L34 -36 Z" fill="#5a96c4"/>
+    <path d="M-12 34 L-34 62 L8 40 Z" fill="#5a96c4"/>
+    <ellipse cx="-68" cy="6" rx="18" ry="10" fill="#a9d4f5" stroke-width="2"/>
+    <circle cx="-46" cy="-10" r="6" fill="#2b1c10" stroke="none"/><circle cx="-44" cy="-12" r="2" fill="#fff" stroke="none"/>
+    <path d="M-88 6 q14 12 30 4" fill="none" stroke-width="3" stroke-linecap="round"/>
+  </g>`;
+}
+
+function crab() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M-36 14 q-16 -22 -40 -18 q-4 14 12 20" fill="none" stroke="#e8603c" stroke-width="9" stroke-linecap="round"/>
+    <path d="M36 14 q16 -22 40 -18 q4 14 -12 20" fill="none" stroke="#e8603c" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-48 -30 q-2 -14 12 -18 l8 14 z" fill="#e8603c"/><path d="M48 -30 q2 -14 -12 -18 l-8 14 z" fill="#e8603c"/>
+    <g fill="none" stroke="#c94a2a" stroke-width="6" stroke-linecap="round">
+      <path d="M-34 40 l-26 22 l-6 22"/><path d="M-18 46 l-16 26 l-2 20"/><path d="M18 46 l16 26 l2 20"/><path d="M34 40 l26 22 l6 22"/>
+    </g>
+    <ellipse cx="0" cy="28" rx="48" ry="34" fill="#e8603c"/>
+    <circle cx="-16" cy="12" r="8" fill="#ffffff"/><circle cx="16" cy="12" r="8" fill="#ffffff"/>
+    <circle cx="-16" cy="12" r="3.6" fill="#2b1c10" stroke="none"/><circle cx="16" cy="12" r="3.6" fill="#2b1c10" stroke="none"/>
+    <path d="M-12 34 q12 10 24 0" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="-28" cy="42" r="4" fill="#c94a2a" stroke="none"/><circle cx="28" cy="42" r="4" fill="#c94a2a" stroke="none"/>
+  </g>`;
+}
+
+function jellyfish() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M-34 -6 q-8 40 6 62 q6 16 -8 24 M-16 -4 q-4 44 8 66 q8 16 -4 26 M2 -4 q0 46 -4 68 q-2 16 8 24 M20 -6 q8 42 -2 64 q-6 16 6 24 M38 -10 q12 36 4 58 q-4 16 10 22" fill="none" stroke="#b07be8" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-64 0 q0 -66 64 -66 q64 0 64 66 q-16 -8 -24 0 q-10 -10 -20 0 q-10 -10 -20 0 q-10 -10 -20 0 q-10 -10 -20 0 q-8 -8 -24 0 z" fill="#c99af0"/>
+    <circle cx="-22" cy="-34" r="6" fill="#ffffff"/><circle cx="22" cy="-34" r="6" fill="#ffffff"/>
+    <circle cx="-22" cy="-34" r="2.8" fill="#2b1c10" stroke="none"/><circle cx="22" cy="-34" r="2.8" fill="#2b1c10" stroke="none"/>
+    <path d="M-10 -18 q10 10 20 0" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="-36" cy="-52" r="8" fill="#ffffff" stroke="none" opacity="0.5"/>
+  </g>`;
+}
+
+function starfish() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M0 -78 L20 -28 L74 -24 L32 8 L48 62 L0 32 L-48 62 L-32 8 L-74 -24 L-20 -28 Z" fill="#ff9a4a"/>
+    <g stroke="none" fill="#ffd23f"><circle cx="0" cy="-44" r="5"/><circle cx="40" cy="-18" r="5"/><circle cx="-40" cy="-18" r="5"/><circle cx="22" cy="34" r="5"/><circle cx="-22" cy="34" r="5"/></g>
+    <circle cx="0" cy="-4" r="5.5" fill="#ffffff"/><circle cx="0" cy="-4" r="2.6" fill="#2b1c10" stroke="none"/>
+    <path d="M-12 12 q12 8 24 0" fill="none" stroke-width="2.4" stroke-linecap="round"/>
+  </g>`;
+}
+
+function snail() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M-76 76 q34 -8 76 -2 q26 2 44 -6" fill="none" stroke="#cfe3b8" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-24" cy="60" rx="74" ry="22" fill="#d9c08a"/>
+    <ellipse cx="-46" cy="46" rx="34" ry="20" fill="#e6d3a3" transform="rotate(-18 -46 46)"/>
+    <circle cx="54" cy="42" r="28" fill="#d9c08a"/>
+    <path d="M54 42 m0 -20 a20 20 0 1 1 -18 12 a13 13 0 1 1 12 -8" fill="none" stroke="#8a5a30" stroke-width="5" stroke-linecap="round"/>
+    <path d="M62 20 L58 -2 M76 24 L84 4" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="58" cy="-6" r="5" fill="#2b1c10"/><circle cx="86" cy="0" r="5" fill="#2b1c10"/>
+    <circle cx="64" cy="-8" r="1.6" fill="#fff" stroke="none"/><circle cx="88" cy="-2" r="1.6" fill="#fff" stroke="none"/>
+    <path d="M74 40 q8 4 12 0" fill="none" stroke-width="2.4" stroke-linecap="round"/>
+  </g>`;
+}
+
+function ant() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <g fill="none" stroke="#3a2a1c" stroke-width="5" stroke-linecap="round">
+      <path d="M-24 8 l-24 -26 l-12 8"/><path d="M-18 22 l-30 2 l-10 14"/><path d="M-8 32 l-18 22 l-4 18"/>
+      <path d="M14 6 l26 -24 l12 8"/><path d="M20 20 l32 4 l10 14"/><path d="M12 34 l20 20 l4 18"/>
+    </g>
+    <ellipse cx="54" cy="62" rx="34" ry="26" fill="#4a3423" transform="rotate(-14 54 62)"/>
+    <ellipse cx="14" cy="40" rx="20" ry="16" fill="#4a3423"/>
+    <circle cx="-24" cy="4" r="28" fill="#4a3423"/>
+    <circle cx="-36" cy="-4" r="6" fill="#ffffff"/><circle cx="-14" cy="-6" r="6" fill="#ffffff"/>
+    <circle cx="-34" cy="-4" r="2.6" fill="#2b1c10" stroke="none"/><circle cx="-12" cy="-6" r="2.6" fill="#2b1c10" stroke="none"/>
+    <path d="M-38 20 q-10 8 -16 4 M-20 22 q-4 10 2 16" fill="none" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-44 -20 q-10 -16 -24 -18 M-6 -24 q4 -18 18 -22" fill="none" stroke-width="3" stroke-linecap="round"/>
+  </g>`;
+}
+
+function ladybug() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <g fill="none" stroke="#3a2a1c" stroke-width="5" stroke-linecap="round">
+      <path d="M-34 -4 q-22 -8 -30 -22"/><path d="M-40 12 q-24 4 -34 18"/><path d="M-30 28 q-14 14 -16 28"/>
+      <path d="M34 -4 q22 -8 30 -22"/><path d="M40 12 q24 4 34 18"/><path d="M30 28 q14 14 16 28"/>
+    </g>
+    <ellipse cx="0" cy="16" rx="52" ry="52" fill="#e8402f"/>
+    <path d="M0 -36 v104" fill="none" stroke-width="4"/>
+    <circle cx="-24" cy="-4" r="9" fill="#2b1c10" stroke="none"/><circle cx="26" cy="-4" r="9" fill="#2b1c10" stroke="none"/>
+    <circle cx="-26" cy="30" r="8" fill="#2b1c10" stroke="none"/><circle cx="24" cy="30" r="8" fill="#2b1c10" stroke="none"/>
+    <circle cx="-10" cy="52" r="6" fill="#2b1c10" stroke="none"/><circle cx="12" cy="52" r="6" fill="#2b1c10" stroke="none"/>
+    <circle cx="0" cy="-40" r="26" fill="#2b1c10"/>
+    <circle cx="-10" cy="-44" r="7" fill="#ffffff"/><circle cx="10" cy="-44" r="7" fill="#ffffff"/>
+    <circle cx="-10" cy="-44" r="3" fill="#2b1c10" stroke="none"/><circle cx="10" cy="-44" r="3" fill="#2b1c10" stroke="none"/>
+    <path d="M-12 -66 q-6 -18 -20 -24 M12 -66 q6 -18 20 -24" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-32" cy="-90" r="4" fill="#2b1c10"/><circle cx="32" cy="-90" r="4" fill="#2b1c10"/>
+  </g>`;
+}
+
+function dragonfly() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="-44" cy="-42" rx="46" ry="13" fill="#dff3ff" opacity="0.85" transform="rotate(-22 -44 -42)"/>
+    <ellipse cx="44" cy="-42" rx="46" ry="13" fill="#dff3ff" opacity="0.85" transform="rotate(22 44 -42)"/>
+    <ellipse cx="-40" cy="-10" rx="40" ry="11" fill="#dff3ff" opacity="0.85" transform="rotate(10 -40 -10)"/>
+    <ellipse cx="40" cy="-10" rx="40" ry="11" fill="#dff3ff" opacity="0.85" transform="rotate(-10 40 -10)"/>
+    <ellipse cx="0" cy="42" rx="9" ry="52" fill="#2fa8c9"/>
+    <path d="M0 -4 h20 M0 18 h18 M0 40 h16 M0 60 h12" fill="none" stroke="#2b1c10" stroke-width="7" stroke-linecap="round"/>
+    <path d="M0 90 l-8 16 l16 0 z" fill="#2fa8c9"/>
+    <circle cx="0" cy="-42" r="20" fill="#2fa8c9"/>
+    <circle cx="-12" cy="-46" r="10" fill="#ffffff"/><circle cx="12" cy="-46" r="10" fill="#ffffff"/>
+    <circle cx="-11" cy="-45" r="4.4" fill="#2b1c10" stroke="none"/><circle cx="13" cy="-45" r="4.4" fill="#2b1c10" stroke="none"/>
+    <path d="M-8 -22 q8 6 16 0" fill="none" stroke-width="2.4" stroke-linecap="round"/>
+  </g>`;
+}
+
+function crocodile() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M72 10 L106 -10 L98 14 L106 34 Z" fill="#4f8f4a"/>
+    <path d="M-28 -34 L10 -40 L22 -14 L-16 -10 Z" fill="#4f8f4a" transform="rotate(18 0 -24)"/>
+    <ellipse cx="26" cy="20" rx="58" ry="30" fill="#5a9e54"/>
+    <g fill="none" stroke="#2f6b2c" stroke-width="4" stroke-linecap="round">
+      <path d="M6 0 l-4 18 M26 0 l-2 20 M46 2 l0 18 M64 6 l2 14"/>
+    </g>
+    <path d="M-28 22 L-94 10 Q-104 20 -92 30 L-28 46 Z" fill="#5a9e54"/>
+    <path d="M-90 30 L-30 40 L-30 48 L-84 40 Z" fill="#f6f0c8"/>
+    <path d="M-84 26 l6 8 l6 -6 l6 8 l6 -6 l6 8 l6 -6 l6 8 l6 -6" fill="#ffffff" stroke-width="2"/>
+    <circle cx="-34" cy="-4" r="9" fill="#ffd23f"/><circle cx="-34" cy="-4" r="4.4" fill="#2b1c10" stroke="none"/>
+    <circle cx="-46" cy="-2" r="2.4" fill="#2b1c10" stroke="none"/>
+    <rect x="-14" y="40" width="18" height="22" rx="7" fill="#4f8f4a"/><rect x="30" y="44" width="18" height="20" rx="7" fill="#4f8f4a"/>
+  </g>`;
+}
+
+function scorpion() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M30 20 q40 4 46 -26 q6 -30 -20 -34 q-20 -2 -22 16 q0 14 14 14" fill="none" stroke="#c98a2b" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="60" cy="-50" r="9" fill="#c98a2b"/>
+    <path d="M60 -58 l6 -14 l4 14 z" fill="#2b1c10"/>
+    <g fill="none" stroke="#a86a1c" stroke-width="6" stroke-linecap="round">
+      <path d="M-18 14 l-30 -14 l-26 6"/><path d="M-16 24 l-32 4 l-22 16"/>
+      <path d="M-4 34 l-18 22 l-8 24"/><path d="M14 34 l14 24 l2 24"/>
+      <path d="M20 20 l32 8 l24 22"/>
+    </g>
+    <path d="M-22 6 q-20 -18 -40 -10 q6 18 24 16" fill="#e6a63f"/>
+    <path d="M-30 4 q-16 -10 -28 -8 l-16 -10 l12 18 l-12 8 z" fill="#c98a2b"/>
+    <ellipse cx="-2" cy="22" rx="30" ry="20" fill="#c98a2b"/>
+    <ellipse cx="22" cy="22" rx="18" ry="14" fill="#a86a1c"/>
+    <circle cx="28" cy="20" r="4" fill="#2b1c10" stroke="none"/>
+  </g>`;
+}
+
+function raccoon() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M44 50 q50 4 44 -40" fill="none" stroke="#2b1c10" stroke-width="24" stroke-linecap="round"/>
+    <path d="M44 50 q50 4 44 -40" fill="none" stroke="#8a94a3" stroke-width="18" stroke-linecap="round"/>
+    <path d="M62 32 l10 -12 M74 18 l10 -12 M84 0 l10 -8" fill="none" stroke="#2b1c10" stroke-width="12" stroke-linecap="round"/>
+    <ellipse cx="0" cy="48" rx="50" ry="42" fill="#9aa3b2"/>
+    <ellipse cx="0" cy="56" rx="30" ry="28" fill="#dfe5ec" stroke="none"/>
+    <circle cx="-44" cy="-64" r="18" fill="#9aa3b2"/><circle cx="44" cy="-64" r="18" fill="#9aa3b2"/>
+    <circle cx="-44" cy="-64" r="9" fill="#dfe5ec" stroke="none"/><circle cx="44" cy="-64" r="9" fill="#dfe5ec" stroke="none"/>
+    <circle cx="0" cy="-46" r="44" fill="#9aa3b2"/>
+    <path d="M-46 -52 q46 -22 92 0 q-10 26 -46 26 q-36 0 -46 -26 z" fill="#2b2d33"/>
+    <circle cx="-18" cy="-50" r="8" fill="#ffffff"/><circle cx="18" cy="-50" r="8" fill="#ffffff"/>
+    <circle cx="-16" cy="-50" r="4" fill="#2b1c10" stroke="none"/><circle cx="20" cy="-50" r="4" fill="#2b1c10" stroke="none"/>
+    <ellipse cx="0" cy="-28" rx="9" ry="6" fill="#2b1c10" stroke="none"/>
+    <path d="M0 -22 v4 M0 -18 q-8 7 -14 0 M0 -18 q8 7 14 0" fill="none" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="90" rx="16" ry="9" fill="#2b2d33"/><ellipse cx="26" cy="90" rx="16" ry="9" fill="#2b2d33"/>
+  </g>`;
+}
+
+function sloth() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M44 70 q34 4 32 -34" fill="none" stroke="#8a6a4a" stroke-width="16" stroke-linecap="round"/>
+    <ellipse cx="0" cy="42" rx="50" ry="50" fill="#a88460"/>
+    <ellipse cx="0" cy="44" rx="30" ry="36" fill="#e6d3b8" stroke="none"/>
+    <path d="M-44 42 q-28 -10 -22 -40 q4 -18 22 -12 q14 6 6 22" fill="#a88460"/>
+    <path d="M44 42 q28 -10 22 -40 q-4 -18 -22 -12 q-14 6 -6 22" fill="#a88460"/>
+    <path d="M-52 -22 l-8 -16 M-44 -28 l-4 -18 M52 -22 l8 -16 M44 -28 l4 -18" fill="none" stroke="#2b1c10" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="0" cy="-42" r="40" fill="#a88460"/>
+    <path d="M-34 -50 q34 -22 68 0 q-6 10 -14 12 q-20 -8 -40 0 q-8 -2 -14 -12 z" fill="#2b2d33"/>
+    <circle cx="-16" cy="-48" r="6" fill="#2b1c10" stroke="none"/><circle cx="16" cy="-48" r="6" fill="#2b1c10" stroke="none"/>
+    <circle cx="-14" cy="-50" r="2" fill="#fff" stroke="none"/><circle cx="18" cy="-50" r="2" fill="#fff" stroke="none"/>
+    <ellipse cx="0" cy="-24" rx="10" ry="8" fill="#2b1c10" stroke="none"/>
+    <path d="M0 -16 q-10 10 -18 2 M0 -16 q10 10 18 2" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M-28 88 v10 h-14 M-28 98 h14 M28 88 v10 h-14 M28 98 h14" fill="none" stroke="#6b4f36" stroke-width="7" stroke-linecap="round"/>
+  </g>`;
+}
+
+function goat() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M46 32 q26 -8 20 -30 q-14 8 -12 20 z" fill="#f4f6fb"/>
+    <rect x="-38" y="60" width="14" height="32" rx="7" fill="#e8ebf2"/><rect x="-14" y="60" width="14" height="32" rx="7" fill="#f4f6fb"/>
+    <rect x="18" y="60" width="14" height="32" rx="7" fill="#e8ebf2"/><rect x="40" y="60" width="14" height="32" rx="7" fill="#f4f6fb"/>
+    <rect x="-40" y="88" width="18" height="9" rx="4" fill="#2b1c10"/><rect x="16" y="88" width="18" height="9" rx="4" fill="#2b1c10"/>
+    <ellipse cx="8" cy="36" rx="50" ry="36" fill="#f4f6fb"/>
+    <ellipse cx="30" cy="34" rx="18" ry="14" fill="#2b2d33" stroke="none"/>
+    <ellipse cx="-10" cy="42" rx="14" ry="11" fill="#2b2d33" stroke="none"/>
+    <path d="M-36 -74 q-16 -16 -34 -12 q6 16 22 20 z" fill="#c9a26a"/>
+    <path d="M-6 -78 q10 -18 26 -20 q-2 16 -14 24 z" fill="#c9a26a"/>
+    <ellipse cx="-22" cy="-42" rx="28" ry="30" fill="#f4f6fb" transform="rotate(-14 -22 -42)"/>
+    <ellipse cx="-46" cy="-24" rx="14" ry="10" fill="#ffb3c1"/>
+    <circle cx="-42" cy="-26" r="2.6" fill="#2b1c10" stroke="none"/><circle cx="-50" cy="-24" r="2.6" fill="#2b1c10" stroke="none"/>
+    <circle cx="-24" cy="-48" r="5" fill="#2b1c10" stroke="none"/><circle cx="-22" cy="-50" r="1.8" fill="#fff" stroke="none"/>
+    <path d="M-34 -12 q-2 16 8 20" fill="none" stroke-width="4" stroke-linecap="round"/>
+  </g>`;
+}
+
+function donkey() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M46 34 q34 6 30 -30" fill="none" stroke="#8a6a4a" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="78" cy="12" r="8" fill="#3a2a1c"/>
+    <rect x="-38" y="58" width="15" height="34" rx="6" fill="#9a7a5a"/><rect x="-14" y="58" width="15" height="34" rx="6" fill="#8a6a4a"/>
+    <rect x="20" y="58" width="15" height="34" rx="6" fill="#9a7a5a"/><rect x="42" y="58" width="15" height="34" rx="6" fill="#8a6a4a"/>
+    <rect x="-40" y="88" width="19" height="9" rx="4" fill="#2b2d33"/><rect x="18" y="88" width="19" height="9" rx="4" fill="#2b2d33"/>
+    <ellipse cx="10" cy="36" rx="52" ry="36" fill="#9a7a5a"/>
+    <ellipse cx="10" cy="48" rx="30" ry="22" fill="#d9c7b0" stroke="none"/>
+    <path d="M-46 -62 L-14 -72 L4 6 L-38 16 Z" fill="#9a7a5a"/>
+    <path d="M-52 -56 q-14 28 0 52" fill="none" stroke="#3a2a1c" stroke-width="12" stroke-linecap="round"/>
+    <path d="M-58 -70 L-70 -110 L-40 -84 Z" fill="#9a7a5a"/><path d="M-36 -82 L-24 -112 L-14 -80 Z" fill="#9a7a5a"/>
+    <ellipse cx="-44" cy="-72" rx="30" ry="22" fill="#9a7a5a"/>
+    <ellipse cx="-68" cy="-60" rx="16" ry="12" fill="#d9c7b0"/>
+    <circle cx="-76" cy="-60" r="2.4" fill="#2b1c10" stroke="none"/>
+    <circle cx="-44" cy="-78" r="5" fill="#2b1c10" stroke="none"/><circle cx="-42" cy="-80" r="1.8" fill="#fff" stroke="none"/>
+    <path d="M-40 -96 l-2 -12 M-28 -98 l2 -12" fill="none" stroke="#3a2a1c" stroke-width="5" stroke-linecap="round"/>
+  </g>`;
+}
+
+function llama() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M48 26 q22 -6 18 -28 q-12 8 -10 18" fill="#f1e3cf"/>
+    <rect x="-36" y="56" width="14" height="36" rx="6" fill="#e6d3b8"/><rect x="-12" y="56" width="14" height="36" rx="6" fill="#f1e3cf"/>
+    <rect x="20" y="56" width="14" height="36" rx="6" fill="#e6d3b8"/><rect x="42" y="56" width="14" height="36" rx="6" fill="#f1e3cf"/>
+    <rect x="-38" y="88" width="18" height="9" rx="4" fill="#8a6a4a"/><rect x="18" y="88" width="18" height="9" rx="4" fill="#8a6a4a"/>
+    <ellipse cx="8" cy="30" rx="52" ry="38" fill="#f1e3cf"/>
+    <g fill="none" stroke="#d9c7b0" stroke-width="5" stroke-linecap="round">
+      <path d="M-16 4 q4 22 0 40"/><path d="M8 2 q4 24 0 44"/><path d="M32 6 q4 20 0 38"/>
+    </g>
+    <path d="M-44 42 q-10 -32 -8 -72 q0 -18 16 -18 q16 0 16 18 l-2 72 z" fill="#f1e3cf"/>
+    <path d="M-44 42 q-10 -32 -8 -72 q0 -18 16 -18 q16 0 16 18 l-2 72 z" fill="#f1e3cf"/>
+    <ellipse cx="-36" cy="-64" rx="28" ry="24" fill="#f1e3cf"/>
+    <ellipse cx="-58" cy="-52" rx="12" ry="10" fill="#e6d3b8"/>
+    <circle cx="-64" cy="-54" r="2.4" fill="#2b1c10" stroke="none"/>
+    <circle cx="-42" cy="-70" r="5" fill="#2b1c10" stroke="none"/><circle cx="-40" cy="-72" r="1.8" fill="#fff" stroke="none"/>
+    <path d="M-52 -86 l-6 -24 l16 20 z M-30 -88 l2 -24 l8 22 z" fill="#e6d3b8"/>
+  </g>`;
+}
+
+function peacock() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <g stroke="#2b1c10" stroke-width="17" stroke-linecap="round">
+      <path d="M0 40 Q-56 10 -70 -40"/><path d="M0 40 Q-32 -6 -34 -62"/><path d="M0 40 Q-8 -16 0 -76"/>
+      <path d="M0 40 Q16 -14 34 -60"/><path d="M0 40 Q44 2 68 -38"/><path d="M0 40 Q62 34 96 -4"/><path d="M0 40 Q-62 36 -94 2"/>
+    </g>
+    <g fill="none" stroke="#2fa86b" stroke-width="12" stroke-linecap="round">
+      <path d="M0 40 Q-56 10 -70 -40"/><path d="M0 40 Q-32 -6 -34 -62"/><path d="M0 40 Q-8 -16 0 -76"/>
+      <path d="M0 40 Q16 -14 34 -60"/><path d="M0 40 Q44 2 68 -38"/><path d="M0 40 Q62 34 96 -4"/><path d="M0 40 Q-62 36 -94 2"/>
+    </g>
+    <g fill="#2b6fd6" stroke-width="2"><circle cx="-70" cy="-42" r="13"/><circle cx="-34" cy="-64" r="13"/><circle cx="0" cy="-78" r="13"/><circle cx="34" cy="-62" r="13"/><circle cx="68" cy="-40" r="13"/><circle cx="96" cy="-4" r="13"/><circle cx="-94" cy="2" r="13"/></g>
+    <g fill="#ffd23f" stroke="none"><circle cx="-70" cy="-42" r="6"/><circle cx="-34" cy="-64" r="6"/><circle cx="0" cy="-78" r="6"/><circle cx="34" cy="-62" r="6"/><circle cx="68" cy="-40" r="6"/><circle cx="96" cy="-4" r="6"/><circle cx="-94" cy="2" r="6"/></g>
+    <ellipse cx="0" cy="58" rx="30" ry="34" fill="#2b6fd6"/>
+    <circle cx="0" cy="26" r="22" fill="#2b6fd6"/>
+    <circle cx="0" cy="28" r="12" fill="#fff8e7"/>
+    <circle cx="-6" cy="24" r="3" fill="#2b1c10" stroke="none"/>
+    <path d="M0 20 l0 14 l8 4" fill="#ffd23f"/>
+    <path d="M-14 6 l-6 -14 l12 2 z M2 4 l4 -16 l8 12 z M14 8 l10 -12 l0 14 z" fill="#2b6fd6"/>
+    <path d="M-10 92 v8 h-10 M10 92 v8 h10" fill="none" stroke="#e6a63f" stroke-width="5" stroke-linecap="round"/>
+  </g>`;
+}
+
+function swan() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M44 34 q34 2 30 -28 q-16 10 -14 22 q-8 -6 -16 -2 z" fill="#f4f6fb"/>
+    <ellipse cx="0" cy="40" rx="62" ry="40" fill="#f4f6fb"/>
+    <path d="M-20 30 q28 28 54 4 q-22 34 -54 12 z" fill="#dfe5ec" stroke-width="2.5"/>
+    <path d="M60 26 q-8 -20 -18 -44 q-10 -24 4 -42 q14 -16 30 -2 q12 12 2 26" fill="none" stroke="#2b1c10" stroke-width="22" stroke-linecap="round"/>
+    <path d="M60 26 q-8 -20 -18 -44 q-10 -24 4 -42 q14 -16 30 -2 q12 12 2 26" fill="none" stroke="#f4f6fb" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="80" cy="-34" r="14" fill="#f4f6fb"/>
+    <path d="M92 -34 l22 6 l-22 10 z" fill="#ff9a2b"/>
+    <circle cx="74" cy="-36" r="4.4" fill="#2b1c10" stroke="none"/><circle cx="75" cy="-38" r="1.6" fill="#fff" stroke="none"/>
+  </g>`;
+}
+
+function flamingo() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M-10 44 q-18 20 -10 46" fill="none" stroke="#ff7fa6" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-20 92 h-14 M-20 90 l-12 6 M8 44 v46 l14 0 M8 90 l12 6" fill="none" stroke="#ff7fa6" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="0" cy="26" rx="52" ry="40" fill="#ff9ab8"/>
+    <path d="M20 20 q28 26 48 2 q-22 30 -48 10 z" fill="#ff7fa6" stroke-width="2.5"/>
+    <path d="M46 14 q2 -36 -6 -66 q-6 -24 6 -38 q14 -12 22 2" fill="none" stroke="#2b1c10" stroke-width="20" stroke-linecap="round"/>
+    <path d="M46 14 q2 -36 -6 -66 q-6 -24 6 -38 q14 -12 22 2" fill="none" stroke="#ff9ab8" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="70" cy="-94" r="13" fill="#ff9ab8"/>
+    <path d="M80 -96 l26 10 l-24 8 l-7 -6 z" fill="#ffd23f"/>
+    <path d="M82 -84 l20 6 l-18 -10 z" fill="#2b1c10" stroke="none"/>
+    <circle cx="66" cy="-98" r="4" fill="#2b1c10" stroke="none"/><circle cx="67" cy="-100" r="1.5" fill="#fff" stroke="none"/>
+  </g>`;
+}
+
+function eagle() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <path d="M-8 10 Q-44 -34 -96 -22 Q-74 -10 -70 4 Q-48 -4 -40 14 Q-22 6 -6 26 Z" fill="#7a5a3a"/>
+    <path d="M8 10 Q44 -34 96 -22 Q74 -10 70 4 Q48 -4 40 14 Q22 6 6 26 Z" fill="#7a5a3a"/>
+    <g fill="none" stroke="#5a3f26" stroke-width="4" stroke-linecap="round">
+      <path d="M-46 -8 l-16 8 M-66 -14 l-14 10 M-24 -6 l-14 12 M46 -8 l16 8 M66 -14 l14 10 M24 -6 l14 12"/>
+    </g>
+    <ellipse cx="0" cy="28" rx="30" ry="46" fill="#7a5a3a"/>
+    <ellipse cx="0" cy="40" rx="18" ry="30" fill="#e6d3b8" stroke="none""/>
+    <path d="M-22 68 v10 h-14 M-22 78 h12 M22 68 v10 h14 M22 78 h-12" fill="none" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="0" cy="-42" r="32" fill="#fff8e7"/>
+    <path d="M-12 -44 q10 -12 22 -2" fill="none" stroke="#2b1c10" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-10" cy="-52" r="5" fill="#2b1c10" stroke="none"/><circle cx="8" cy="-54" r="5" fill="#2b1c10" stroke="none"/>
+    <path d="M-10 -38 L10 -38 L6 -14 L-6 -14 Z" fill="#ffd23f"/>
+    <path d="M-8 -28 l6 6 l6 -8 l-2 -8" fill="none" stroke="#2b1c10" stroke-width="2.6" stroke-linecap="round"/>
+  </g>`;
+}
+
+function turkey() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <g fill="#c98a2b" stroke-width="2.5">
+      <path d="M40 34 Q68 -16 58 -62 Q40 -26 48 30 Z"/>
+      <path d="M30 24 Q40 -34 22 -76 Q16 -34 32 18 Z"/>
+      <path d="M14 16 Q8 -40 -14 -78 Q-8 -30 10 10 Z"/>
+      <path d="M0 8 Q-24 -36 -50 -62 Q-34 -16 -4 6 Z"/>
+    </g>
+    <g fill="#e8402f" stroke="none">
+      <circle cx="58" cy="-62" r="7"/><circle cx="22" cy="-76" r="7"/><circle cx="-14" cy="-78" r="7"/><circle cx="-50" cy="-62" r="7"/>
+    </g>
+    <ellipse cx="0" cy="40" rx="42" ry="46" fill="#7a4a2a"/>
+    <ellipse cx="0" cy="46" rx="26" ry="34" fill="#a8703f" stroke="none"/>
+    <ellipse cx="-32" cy="34" rx="12" ry="24" fill="#5a3420" transform="rotate(14 -32 34)"/><ellipse cx="32" cy="34" rx="12" ry="24" fill="#5a3420" transform="rotate(-14 32 34)"/>
+    <circle cx="0" cy="-36" r="26" fill="#7a4a2a"/>
+    <path d="M-18 -48 q2 -16 14 -14 q-2 12 4 16 z" fill="#e8402f"/>
+    <path d="M-8 -32 q8 6 16 0 l4 14 l-12 4 z" fill="#ffd23f"/>
+    <circle cx="-8" cy="-42" r="4.6" fill="#2b1c10" stroke="none"/><circle cx="-7" cy="-44" r="1.6" fill="#fff" stroke="none"/>
+    <path d="M-12 84 v10 M-12 94 l-12 6 M-12 94 l10 6 M12 84 v10 M12 94 l-12 6 M12 94 l10 6" fill="none" stroke="#e6a63f" stroke-width="6" stroke-linecap="round"/>
+  </g>`;
+}
+
+function hamster() {
+  return `<g stroke="#2b1c10" stroke-width="3" stroke-linejoin="round">
+    <circle cx="-38" cy="-108" r="14" fill="#e6a65c"/><circle cx="38" cy="-108" r="14" fill="#e6a65c"/>
+    <circle cx="-38" cy="-108" r="7" fill="#ffb3c1" stroke="none"/><circle cx="38" cy="-108" r="7" fill="#ffb3c1" stroke="none"/>
+    <ellipse cx="0" cy="38" rx="54" ry="50" fill="#f1b96f"/>
+    <ellipse cx="0" cy="48" rx="36" ry="36" fill="#fff3e0" stroke="none"/>
+    <ellipse cx="-26" cy="92" rx="18" ry="10" fill="#ffb3c1"/><ellipse cx="26" cy="92" rx="18" ry="10" fill="#ffb3c1"/>
+    <ellipse cx="0" cy="-40" rx="46" ry="40" fill="#f1b96f"/>
+    <ellipse cx="-30" cy="-14" rx="22" ry="20" fill="#fff3e0"/><ellipse cx="30" cy="-14" rx="22" ry="20" fill="#fff3e0"/>
+    <path d="M-50 -22 q-10 8 -16 2 M50 -22 q10 8 16 2" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="-18" cy="-52" r="7" fill="#2b1c10" stroke="none"/><circle cx="18" cy="-52" r="7" fill="#2b1c10" stroke="none"/>
+    <circle cx="-16" cy="-54" r="2.4" fill="#fff" stroke="none"/><circle cx="20" cy="-54" r="2.4" fill="#fff" stroke="none"/>
+    <ellipse cx="0" cy="-36" rx="6" ry="4.4" fill="#ff8fa3" stroke-width="2"/>
+    <path d="M-8 -26 h16 v8 h-16 z" fill="#ffffff" stroke-width="2"/>
+    <path d="M0 -30 v4 M0 -26 q-8 7 -14 0 M0 -26 q8 7 14 0" fill="none" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="0" cy="-70" rx="18" ry="7" fill="#fff3e0" stroke="none"/>
+  </g>`;
+}
+
 function krys() {
   // Krys is the user's own SVG (public/krys.svg), placed in a rounded frame.
   return `<g stroke="none">
@@ -1110,6 +1604,36 @@ const SUBJECTS = {
   mouse: { label: "a mouse", draw: mouse },
   kangaroo: { label: "a kangaroo", draw: kangaroo },
   koala: { label: "a koala", draw: koala },
+  hippo: { label: "a hippo", draw: hippo },
+  rhino: { label: "a rhino", draw: rhino },
+  camel: { label: "a camel", draw: camel },
+  gorilla: { label: "a gorilla", draw: gorilla },
+  deer: { label: "a deer", draw: deer },
+  squirrel: { label: "a squirrel", draw: squirrel },
+  hedgehog: { label: "a hedgehog", draw: hedgehog },
+  bat: { label: "a bat", draw: bat },
+  seal: { label: "a seal", draw: seal },
+  dolphin: { label: "a dolphin", draw: dolphin },
+  crab: { label: "a crab", draw: crab },
+  jellyfish: { label: "a jellyfish", draw: jellyfish },
+  starfish: { label: "a starfish", draw: starfish },
+  snail: { label: "a snail", draw: snail },
+  ant: { label: "an ant", draw: ant },
+  ladybug: { label: "a ladybug", draw: ladybug },
+  dragonfly: { label: "a dragonfly", draw: dragonfly },
+  crocodile: { label: "a crocodile", draw: crocodile },
+  scorpion: { label: "a scorpion", draw: scorpion },
+  raccoon: { label: "a raccoon", draw: raccoon },
+  sloth: { label: "a sloth", draw: sloth },
+  goat: { label: "a goat", draw: goat },
+  donkey: { label: "a donkey", draw: donkey },
+  llama: { label: "a llama", draw: llama },
+  peacock: { label: "a peacock", draw: peacock },
+  swan: { label: "a swan", draw: swan },
+  flamingo: { label: "a flamingo", draw: flamingo },
+  eagle: { label: "an eagle", draw: eagle },
+  turkey: { label: "a turkey", draw: turkey },
+  hamster: { label: "a hamster", draw: hamster },
   flower: { label: "a flower", draw: flower },
   tree: { label: "a tree", draw: tree },
   house: { label: "a house", draw: house },
@@ -1169,6 +1693,36 @@ const SUBJECT_PATTERNS = [
   ["mouse", /\b(mouse|mice)\b/],
   ["kangaroo", /\bkangaroo\b/],
   ["koala", /\bkoala\b/],
+  ["hippo", /\b(hippo|hippopotamus)\b/],
+  ["rhino", /\b(rhino|rhinoceros)\b/],
+  ["camel", /\bcamel\b/],
+  ["gorilla", /\bgorilla\b/],
+  ["deer", /\b(deer|fawn)\b/],
+  ["squirrel", /\bsquirrel\b/],
+  ["hedgehog", /\bhedgehog\b/],
+  ["bat", /\bbat\b/],
+  ["seal", /\bseal\b/],
+  ["dolphin", /\bdolphin\b/],
+  ["crab", /\bcrab\b/],
+  ["jellyfish", /\bjellyfish\b/],
+  ["starfish", /\b(starfish|sea star)\b/],
+  ["snail", /\bsnail\b/],
+  ["ant", /\bant\b/],
+  ["ladybug", /\b(ladybug|ladybird)\b/],
+  ["dragonfly", /\bdragonfly\b/],
+  ["crocodile", /\b(crocodile|alligator|croc)\b/],
+  ["scorpion", /\bscorpion\b/],
+  ["raccoon", /\b(raccoon|racoon)\b/],
+  ["sloth", /\bsloth\b/],
+  ["goat", /\bgoat\b/],
+  ["donkey", /\b(donkey|burro)\b/],
+  ["llama", /\b(llama|alpaca)\b/],
+  ["peacock", /\b(peacock|peafowl)\b/],
+  ["swan", /\bswan\b/],
+  ["flamingo", /\bflamingo\b/],
+  ["eagle", /\beagle\b/],
+  ["turkey", /\bturkey\b/],
+  ["hamster", /\bhamster\b/],
   ["flower", /\b(flower|rose|tulip)\b/],
   ["tree", /\btree\b/],
   ["house", /\b(house|home)\b/],
@@ -1187,6 +1741,8 @@ function pickSubjectKeys(text) {
     if (key === "mater" && keys.includes("gamebox")) continue;
     if (key === "lightning" && keys.includes("lightning")) continue;
     if (key === "bear" && keys.includes("panda")) continue;
+    if (key === "seal" && keys.includes("jellyfish")) continue;
+    if (key === "ant" && (keys.includes("elephant") || keys.includes("kangaroo"))) continue;
     if (!keys.includes(key)) keys.push(key);
   }
   return keys.slice(0, 2);
