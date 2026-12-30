@@ -1,0 +1,229 @@
+(More words Joe knows: food, home, jobs, transport, sports, music and feelings.)
+
+Q: What new words do you know?
+A: I know lots of words: planets, weather, food, jobs, vehicles, sports, music, feelings, shapes and colors. Ask me what a word means, like "What is a volcano?" or "What is a doctor?".
+
+Q: What is bread?
+A: Bread is a food made from flour and water and baked in an oven.
+
+Q: What is cheese?
+A: Cheese is a food made from milk.
+
+Q: What is milk?
+A: Milk is a white drink that comes from cows and other animals.
+
+Q: What is an egg?
+A: An egg is a food with a shell that comes from a chicken or other bird.
+
+Q: What is sugar?
+A: Sugar is a sweet white food used to make things taste sweet.
+
+Q: What is salt?
+A: Salt is a white mineral used to flavor food.
+
+Q: What is soup?
+A: Soup is a hot liquid food made with vegetables, meat or other things.
+
+Q: What is pizza?
+A: Pizza is a flat round food with bread, tomato sauce and cheese on top.
+
+Q: What is a burger?
+A: A burger is a round patty of meat in a bread bun.
+
+Q: What is an apple?
+A: An apple is a round fruit that can be red, green or yellow.
+
+Q: What is a banana?
+A: A banana is a long yellow fruit.
+
+Q: What is an orange?
+A: An orange is a round orange fruit full of juice.
+
+Q: What is a carrot?
+A: A carrot is a long orange vegetable.
+
+Q: What is a potato?
+A: A potato is a round vegetable that grows in the ground.
+
+Q: What is rice?
+A: Rice is a small white grain that people cook and eat.
+
+Q: What is pasta?
+A: Pasta is a food made from flour and water, like spaghetti.
+
+Q: What is chocolate?
+A: Chocolate is a sweet brown food made from cocoa beans.
+
+Q: What is coffee?
+A: Coffee is a dark drink made from roasted beans. It helps some people stay awake.
+
+Q: What is tea?
+A: Tea is a hot drink made by putting leaves in hot water.
+
+Q: What is juice?
+A: Juice is a sweet drink squeezed from fruit.
+
+Q: What is breakfast?
+A: Breakfast is the first meal of the day.
+
+Q: What is lunch?
+A: Lunch is the meal in the middle of the day.
+
+Q: What is dinner?
+A: Dinner is the last main meal of the day.
+
+Q: What is a fridge?
+A: A fridge is a cold machine that keeps food fresh.
+
+Q: What is an oven?
+A: An oven is a hot box in a kitchen used to cook food.
+
+Q: What is a fork?
+A: A fork is a tool with pointed ends used for eating.
+
+Q: What is a spoon?
+A: A spoon is a tool with a round end used for eating soup and other foods.
+
+Q: What is a knife?
+A: A knife is a sharp tool for cutting.
+
+Q: What is a plate?
+A: A plate is a flat dish for food.
+
+Q: What is a cup?
+A: A cup is a small container for drinking.
+
+Q: What is a clock?
+A: A clock is a machine that shows the time.
+
+Q: What is a key?
+A: A key is a small metal tool that opens a lock.
+
+Q: What is an umbrella?
+A: An umbrella is a tool with cloth on a stick that keeps rain off you.
+
+Q: What is a backpack?
+A: A backpack is a bag you carry on your back.
+
+Q: What is a pencil?
+A: A pencil is a tool for writing that uses graphite.
+
+Q: What is a book?
+A: A book is a set of pages with words or pictures.
+
+Q: What is a chair?
+A: A chair is a seat for one person.
+
+Q: What is a table?
+A: A table is a piece of furniture with a flat top and legs.
+
+Q: What is a mirror?
+A: A mirror is a smooth glass surface that shows a reflection.
+
+Q: What is a doctor?
+A: A doctor is a person who helps sick people get better.
+
+Q: What is a teacher?
+A: A teacher is a person who helps people learn.
+
+Q: What is a farmer?
+A: A farmer is a person who grows crops and takes care of farm animals.
+
+Q: What is a chef?
+A: A chef is a person who cooks food for a living.
+
+Q: What is a pilot?
+A: A pilot is a person who flies an airplane.
+
+Q: What is a firefighter?
+A: A firefighter is a person who puts out fires and saves people.
+
+Q: What is a nurse?
+A: A nurse is a person who takes care of sick people.
+
+Q: What is an artist?
+A: An artist is a person who makes art.
+
+Q: What is a singer?
+A: A singer is a person who sings songs.
+
+Q: What is a car?
+A: A car is a machine with four wheels that people drive on roads.
+
+Q: What is a bus?
+A: A bus is a long vehicle that carries many people.
+
+Q: What is a train?
+A: A train is a line of cars that runs on rails.
+
+Q: What is an airplane?
+A: An airplane is a machine with wings that flies in the sky.
+
+Q: What is a boat?
+A: A boat is a vehicle that moves on water.
+
+Q: What is a bicycle?
+A: A bicycle is a vehicle with two wheels that you ride by pedaling.
+
+Q: What is a motorcycle?
+A: A motorcycle is a fast two-wheeled vehicle with an engine.
+
+Q: What is a helicopter?
+A: A helicopter is a flying machine with spinning blades on top.
+
+Q: What is a submarine?
+A: A submarine is a boat that can travel under water.
+
+Q: What is football?
+A: Football is a sport where teams try to kick a ball into a goal.
+
+Q: What is basketball?
+A: Basketball is a sport where players throw a ball into a high hoop.
+
+Q: What is tennis?
+A: Tennis is a sport where players hit a ball over a net with rackets.
+
+Q: What is swimming?
+A: Swimming is moving through water with your arms and legs.
+
+Q: What is a guitar?
+A: A guitar is a musical instrument with strings that you pluck.
+
+Q: What is a piano?
+A: A piano is a large musical instrument with black and white keys.
+
+Q: What is a drum?
+A: A drum is a musical instrument that you hit to make a beat.
+
+Q: What is a violin?
+A: A violin is a small musical instrument with strings played with a bow.
+
+Q: What is happy?
+A: Happy means feeling good and glad.
+
+Q: What is sad?
+A: Sad means feeling unhappy.
+
+Q: What is angry?
+A: Angry means feeling mad about something.
+
+Q: What is scared?
+A: Scared means feeling afraid.
+
+Q: What is tired?
+A: Tired means needing rest or sleep.
+
+Q: What is excited?
+A: Excited means feeling very happy about something that will happen.
+
+Q: What is a circle?
+A: A circle is a round shape with no corners.
+
+Q: What is a square?
+A: A square is a shape with four equal sides and four corners.
+
+Q: What is a triangle?
+A: A triangle is a shape with three sides and three corners.
+
+Q: What is red?
+A: Red is a warm color, like a strawberry or a fire truck.
