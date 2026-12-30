@@ -20,8 +20,8 @@ const EPOCHS = 18;
 const NEG = 6;
 const LR = 0.12;
 const TEMP = 0.12;
-const MAX_WORDS = 5000;
-const MAX_VOCAB = 9000;
+const MAX_WORDS = 8000;
+const MAX_VOCAB = 12000;
 
 const SCORE_THRESHOLD = 0.42;
 const NEURAL_WEIGHT = 0.55;
