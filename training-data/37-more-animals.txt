@@ -1,0 +1,277 @@
+(More animals Joe knows, for chat and for drawing.)
+
+Q: What animals do you know now?
+A: I know a lot of animals: lion, tiger, elephant, monkey, zebra, panda, bear, rabbit, fox, wolf, horse, cow, pig, sheep, chicken, duck, frog, snake, turtle, fish, shark, whale, octopus, owl, bee, butterfly, spider, parrot, mouse, kangaroo, koala, cat, dog, penguin, giraffe, hippo, rhino, camel, gorilla, deer, squirrel, hedgehog, bat, seal, dolphin, crab, jellyfish, starfish, snail, ant, ladybug, dragonfly, crocodile, scorpion, raccoon, sloth, goat, donkey, llama, peacock, swan, flamingo, eagle, turkey and hamster.
+
+Q: Can you draw any of those animals?
+A: Yes. Ask me to draw any animal I know. I have a picture for each one. For example: "draw a hippo", "generate a dolphin" or "show me a picture of a peacock".
+
+Q: What is a hippo?
+A: A hippo (hippopotamus) is a big animal from Africa. It lives in rivers and lakes and has a huge mouth.
+
+Q: What do hippos eat?
+A: Hippos mostly eat grass at night. They stay in the water during the day.
+
+Q: Are hippos dangerous?
+A: Yes. Hippos are very strong and can be dangerous if you get too close.
+
+Q: What is a rhino?
+A: A rhino (rhinoceros) is a big grey animal from Africa and Asia. It has one or two horns on its nose.
+
+Q: What does a rhino eat?
+A: Rhinos eat plants, grass and leaves.
+
+Q: What is a baby rhino called?
+A: A baby rhino is called a calf.
+
+Q: What is a camel?
+A: A camel is a desert animal with one hump or two humps. It stores fat in its humps.
+
+Q: How long can a camel go without water?
+A: A camel can go for days without drinking water. It saves water in its body.
+
+Q: What is a baby camel called?
+A: A baby camel is called a calf.
+
+Q: What is a gorilla?
+A: A gorilla is the biggest ape. Gorillas live in Africa and eat plants, leaves and fruit.
+
+Q: Are gorillas monkeys?
+A: No. Gorillas are apes, not monkeys. Apes have no tail.
+
+Q: How strong is a gorilla?
+A: A gorilla is very strong, much stronger than a human.
+
+Q: What is a deer?
+A: A deer is a plant-eating animal with long legs. Male deer often have antlers.
+
+Q: What is a male deer called?
+A: A male deer is called a buck. A female deer is called a doe.
+
+Q: What is a baby deer called?
+A: A baby deer is called a fawn.
+
+Q: What is a squirrel?
+A: A squirrel is a small furry animal with a big bushy tail. It lives in trees and eats nuts and seeds.
+
+Q: What do squirrels eat?
+A: Squirrels eat nuts, seeds, fruit and sometimes insects. They bury nuts for winter.
+
+Q: How do squirrels move?
+A: Squirrels climb trees fast and can jump far from branch to branch.
+
+Q: What is a hedgehog?
+A: A hedgehog is a small animal with sharp spines on its back. When it is scared, it rolls into a ball.
+
+Q: What do hedgehogs eat?
+A: Hedgehogs eat insects, worms and some fruit.
+
+Q: Are hedgehogs nocturnal?
+A: Yes. Hedgehogs are mostly active at night.
+
+Q: What is a bat?
+A: A bat is the only mammal that can fly. Bats have wings made of skin and sleep upside down.
+
+Q: Are bats blind?
+A: No. Bats can see, and most use sound echoes to find food in the dark.
+
+Q: What do bats eat?
+A: Many bats eat insects. Some eat fruit, and some drink blood.
+
+Q: What is a seal?
+A: A seal is a sea mammal with flippers. Seals swim well and come out of the water to rest and have babies.
+
+Q: What do seals eat?
+A: Seals eat fish, squid and other sea animals.
+
+Q: Are seals related to dogs?
+A: Seals are not dogs, but they are mammals like dogs. They have fur and breathe air.
+
+Q: What is a dolphin?
+A: A dolphin is a smart sea mammal. Dolphins are not fish. They breathe air through a blowhole.
+
+Q: Are dolphins friendly?
+A: Dolphins often swim near people and play. They are known as very smart animals.
+
+Q: How do dolphins talk?
+A: Dolphins make clicks and whistles. They use them to find food and talk to each other.
+
+Q: What is a crab?
+A: A crab is a sea animal with a hard shell and two big claws. Crabs walk side to side.
+
+Q: What do crabs eat?
+A: Crabs eat small fish, plants and dead things from the sea floor.
+
+Q: Why do crabs walk sideways?
+A: Crabs have legs that bend out to the sides. Walking sideways is faster for them.
+
+Q: What is a jellyfish?
+A: A jellyfish is a soft sea animal with a round bell and long tentacles. Some jellyfish can sting.
+
+Q: Do jellyfish have bones?
+A: No. A jellyfish has no bones, no brain and no heart. Its body is mostly water.
+
+Q: Is a jellyfish a fish?
+A: No. A jellyfish is not a fish. It is a very simple sea animal.
+
+Q: What is a starfish?
+A: A starfish (sea star) is a sea animal shaped like a star. Most have five arms.
+
+Q: Can starfish regrow arms?
+A: Yes. A starfish can grow a new arm if it loses one.
+
+Q: Do starfish have eyes?
+A: Starfish have tiny eye spots at the end of their arms. They can sense light.
+
+Q: What is a snail?
+A: A snail is a small soft animal with a shell on its back. It moves very slowly.
+
+Q: Why do snails leave a trail?
+A: Snails make slime to move. The slime leaves a shiny trail behind them.
+
+Q: Do snails have teeth?
+A: Yes. Snails have tiny teeth to scrape food.
+
+Q: What is an ant?
+A: An ant is a small insect that lives in a group called a colony. Ants are very strong for their size.
+
+Q: How many ants are there?
+A: There are more ants than any other land animal. They live almost everywhere.
+
+Q: What do ants eat?
+A: Ants eat seeds, fruit, other insects and sweet things.
+
+Q: What is a ladybug?
+A: A ladybug is a small red or orange beetle with black spots. It has two pairs of wings.
+
+Q: Are ladybugs helpful?
+A: Yes. Ladybugs eat tiny insects called aphids that harm plants.
+
+Q: Why do ladybugs have spots?
+A: The bright red and black spots warn birds that ladybugs taste bad.
+
+Q: What is a dragonfly?
+A: A dragonfly is a flying insect with four long wings. It can fly very fast.
+
+Q: What do dragonflies eat?
+A: Dragonflies eat mosquitoes and other small insects.
+
+Q: Where do dragonflies live?
+A: Dragonflies live near water, like ponds, rivers and lakes.
+
+Q: What is a crocodile?
+A: A crocodile is a big reptile with a long snout and sharp teeth. It lives in rivers and lakes.
+
+Q: What is the difference between a crocodile and an alligator?
+A: A crocodile has a narrow V-shaped snout. An alligator has a wide U-shaped snout.
+
+Q: Do crocodiles cry?
+A: Crocodiles can make tears while they eat. People say "crocodile tears" for fake crying.
+
+Q: What is a scorpion?
+A: A scorpion is a small animal with eight legs, two claws and a tail with a sting.
+
+Q: Are scorpions spiders?
+A: Scorpions are not spiders, but they are close relatives. Both have eight legs.
+
+Q: Are scorpion stings dangerous?
+A: Most scorpion stings hurt a lot but are not dangerous. A few can be very dangerous.
+
+Q: What is a raccoon?
+A: A raccoon is a furry animal with a black mask on its face and a ringed tail. It comes out at night.
+
+Q: What do raccoons eat?
+A: Raccoons eat almost anything: fruit, insects, fish, eggs and trash.
+
+Q: Are raccoons smart?
+A: Yes. Raccoons are very clever and can open lids and bins.
+
+Q: What is a sloth?
+A: A sloth is a slow animal from South America that lives in trees. It hangs upside down and sleeps a lot.
+
+Q: Why are sloths so slow?
+A: Sloths have a slow body and eat a poor diet of leaves. Moving slowly saves energy.
+
+Q: How much do sloths sleep?
+A: A sloth sleeps a lot, often more than 10 hours a day.
+
+Q: What is a goat?
+A: A goat is a farm animal with horns and hooves. Goats eat plants and can climb very well.
+
+Q: What do goats eat?
+A: Goats eat grass, leaves, branches and almost any plant.
+
+Q: Do goats have beards?
+A: Many goats have a beard of hair under their chin.
+
+Q: What is a donkey?
+A: A donkey is an animal like a small horse with long ears. Donkeys are strong and very patient.
+
+Q: What sound does a donkey make?
+A: A donkey makes a loud hee-haw sound.
+
+Q: Why do donkeys stop?
+A: Donkeys are careful and smart. They may stop instead of doing something unsafe.
+
+Q: What is a llama?
+A: A llama is a fluffy animal from South America with a long neck. It is used to carry things.
+
+Q: Why do llamas spit?
+A: Llamas spit when they are annoyed or afraid.
+
+Q: Are llamas related to camels?
+A: Yes. Llamas are relatives of camels.
+
+Q: What is a peacock?
+A: A peacock is a male peafowl. It has a big fan of long blue and green tail feathers.
+
+Q: Why do peacocks open their tail?
+A: A peacock opens its tail to show off and get the attention of a female.
+
+Q: What is a female peacock called?
+A: A female peafowl is called a peahen.
+
+Q: What is a swan?
+A: A swan is a big white bird with a long neck. It swims on lakes and rivers.
+
+Q: Do swans stay with one partner?
+A: Swans often stay with the same partner for many years.
+
+Q: What do swans eat?
+A: Swans eat water plants, grass and some small insects.
+
+Q: What is a flamingo?
+A: A flamingo is a tall pink bird with long legs and a curved beak. It often stands on one leg.
+
+Q: Why are flamingos pink?
+A: Flamingos are pink because they eat small shrimp and algae with pink color in them.
+
+Q: Why do flamingos stand on one leg?
+A: Standing on one leg helps a flamingo keep warm and rest.
+
+Q: What is an eagle?
+A: An eagle is a big bird of prey with strong claws and very good eyes. It hunts other animals.
+
+Q: What is the bald eagle?
+A: The bald eagle is the national bird of the United States. It has a white head and a yellow beak.
+
+Q: How good is an eagle's eyesight?
+A: An eagle can see a small animal from far away. Its eyesight is much better than a human's.
+
+Q: What is a turkey?
+A: A turkey is a big bird with a fan tail and a red flap of skin on its head. It is often eaten at Thanksgiving.
+
+Q: What sound does a turkey make?
+A: A turkey makes a gobble sound.
+
+Q: Can turkeys fly?
+A: Wild turkeys can fly short distances. Farm turkeys usually cannot.
+
+Q: What is a hamster?
+A: A hamster is a small furry pet with big cheeks. It lives in a cage and is mostly active at night.
+
+Q: Why do hamsters have big cheeks?
+A: Hamsters use their cheeks to carry food to their home.
+
+Q: What do hamsters eat?
+A: Hamsters eat seeds, nuts, fruit and some vegetables.
