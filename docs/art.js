@@ -514,6 +514,15 @@ function smiley() {
   </g>`;
 }
 
+function krys() {
+  // Krys is the user's own SVG (public/krys.svg), placed in a rounded frame.
+  return `<g stroke="none">
+    <ellipse cx="0" cy="104" rx="84" ry="8" fill="rgba(0,0,0,0.22)"/>
+    <rect x="-96" y="-115" width="192" height="218" rx="12" fill="#2b1c10"/>
+    <image href="krys.svg" x="-90" y="-109" width="180" height="206" preserveAspectRatio="xMidYMid meet"/>
+  </g>`;
+}
+
 function blob(rand, prompt) {
   const colors = ["#f0a6ca", "#9ad0f5", "#b5e48c", "#ffd166", "#c8b6ff"];
   const fill = colors[Math.floor(rand() * colors.length)];
@@ -538,6 +547,7 @@ function blob(rand, prompt) {
 const SUBJECTS = {
   gamebox: { label: "a Tow Mater The Game box", draw: gameBox },
   mater: { label: "Tow Mater", draw: mater },
+  krys: { label: "Krys", draw: krys },
   plush: { label: "a giraffe plushie", draw: plushGiraffe },
   giraffe: { label: "a giraffe", draw: giraffe },
   popcorn: { label: "popcorn", draw: popcorn },
@@ -565,6 +575,7 @@ const SUBJECTS = {
 const SUBJECT_PATTERNS = [
   ["gamebox", /tow\s*mater\s*(the\s*)?game|game\s*box|box\s*art/],
   ["mater", /\b(tow\s*mater|mater|tow\s*truck|towtruck)\b/],
+  ["krys", /\b(krys|roger)\b/],
   ["plush", /\b(plush|plushie|plushy)\b/],
   ["giraffe", /\bgiraffe\b/],
   ["popcorn", /\bpopcorn\b/],
@@ -697,7 +708,7 @@ export function drawPicture(rawPrompt) {
   <text x="586" y="436" text-anchor="end" font-family="Trebuchet MS, Arial, sans-serif" font-size="13" font-weight="700" fill="rgba(255,255,255,0.85)">Joe</text>
 </svg>`;
 
-  return { svg, title, known, prompt };
+  return { svg, title, known, prompt, keys };
 }
 
 /**

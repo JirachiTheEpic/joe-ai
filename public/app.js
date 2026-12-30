@@ -328,9 +328,12 @@ async function sendMessage(text) {
     if (drawReq) {
       const art = drawPicture(drawReq.prompt);
       const idea = drawReq.prompt === "something silly" ? "something silly" : `"${drawReq.prompt}"`;
+      const hasKrys = Array.isArray(art.keys) && art.keys.includes("krys");
       const reply = art.known
-        ? `Here is your picture of ${art.title}. I drew it myself with code, right here in your browser.`
-        : `I do not know how to draw ${idea} yet, so here is a silly doodle of it. Ask me to draw Tow Mater, a giraffe plushie, popcorn, Joe, Starry, a rocket or a cat.`;
+        ? hasKrys
+          ? `Here is your picture of ${art.title}. I put Krys in the scene. The Krys art is the one you gave me; the rest is drawn by me with code.`
+          : `Here is your picture of ${art.title}. I drew it myself with code, right here in your browser.`
+        : `I do not know how to draw ${idea} yet, so here is a silly doodle of it. Ask me to draw Tow Mater, Krys, a giraffe plushie, popcorn, Joe, Starry, a rocket or a cat.`;
 
       hideTyping();
       messages.push({
