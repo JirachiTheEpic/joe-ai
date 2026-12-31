@@ -1,0 +1,151 @@
+(Computer and technology words Joe knows.)
+
+Q: What is an algorithm?
+A: An algorithm is a step-by-step set of rules for solving a problem.
+
+Q: What is binary?
+A: Binary is a number system that uses only 0 and 1. Computers use binary.
+
+Q: What is a byte?
+A: A byte is a small unit of computer memory, usually 8 bits.
+
+Q: What is a cache?
+A: A cache is a fast place that stores data so it can be used again quickly.
+
+Q: What is a compiler?
+A: A compiler is a program that turns code into a form the computer can run.
+
+Q: What is a console?
+A: A console is a text window where you type commands. It can also mean a game machine.
+
+Q: What is a controller?
+A: A controller is a device you use to control a game or a machine.
+
+Q: What is a cursor?
+A: A cursor is the small arrow or line on a screen that shows where you point or type.
+
+Q: What is a database?
+A: A database is an organized set of data that a computer can search.
+
+Q: What does debug mean?
+A: To debug means to find and fix mistakes in code.
+
+Q: What is an engine?
+A: An engine is a machine that makes power or movement. It can also mean the part of a game that runs it.
+
+Q: What is an error?
+A: An error is a mistake, often one that stops a program from working.
+
+Q: What is a file?
+A: A file is a saved chunk of information on a computer, like a picture, a text or a program.
+
+Q: What is a folder?
+A: A folder is a place on a computer that holds files or other folders.
+
+Q: What is a frame?
+A: A frame is one picture in an animation or video. It can also be a border or one step of a game update.
+
+Q: What is a function?
+A: A function is a named block of code that does one job.
+
+Q: What is a glitch?
+A: A glitch is a small, sudden bug or fault in a computer or a game.
+
+Q: What are graphics?
+A: Graphics are the pictures and images on a screen.
+
+Q: What is hardware?
+A: Hardware is the physical parts of a computer, like the screen and the keyboard.
+
+Q: What is input?
+A: Input is the information or action that goes into a computer, like typing or a button press.
+
+Q: What is an interface?
+A: An interface is the part of a program that a person sees and uses.
+
+Q: What is a kernel?
+A: A kernel is the core part of an operating system that controls the computer.
+
+Q: What is latency?
+A: Latency is the time it takes for data to move from one place to another.
+
+Q: What is a level?
+A: A level is a stage in a game. It can also mean a height or amount.
+
+Q: What is a library?
+A: A library is a collection of books, or a set of code that a program can use.
+
+Q: What is a loop?
+A: A loop is a set of instructions that repeats again and again.
+
+Q: What is memory?
+A: Memory is the part of a computer that stores data while it works. People also have memory.
+
+Q: What is a menu?
+A: A menu is a list of choices on a screen. It can also be a list of food.
+
+Q: What is a model?
+A: A model is a small copy of something, or a computer program trained to do a job.
+
+Q: What is a module?
+A: A module is one part of a bigger program, or a separate unit.
+
+Q: What is a network?
+A: A network is a group of computers or people that are connected.
+
+Q: What is a node?
+A: A node is a point in a network, or a place where branches meet.
+
+Q: What is output?
+A: Output is the information a computer sends out, like text on a screen or sound.
+
+Q: What is a packet?
+A: A packet is a small piece of data sent over a network.
+
+Q: What is a pixel?
+A: A pixel is a tiny dot of color on a screen. Pictures are made of pixels.
+
+Q: What is a plugin?
+A: A plugin is a small extra program that adds features to a bigger program.
+
+Q: What is a port?
+A: A port is a place where data enters or leaves a computer. It can also be a place where ships stop.
+
+Q: What is a process?
+A: A process is a series of steps that makes something happen. A running program is also a process.
+
+Q: What is a protocol?
+A: A protocol is a set of rules for computers to talk to each other.
+
+Q: What does render mean?
+A: To render means to draw or make a picture, especially with a computer.
+
+Q: What is a repository?
+A: A repository is a place where code or files are stored, often on a website like GitHub.
+
+Q: What is runtime?
+A: Runtime is the time when a program is running. It can also mean the program that runs code.
+
+Q: What is a script?
+A: A script is a short program or a set of commands. It can also be the words of a play or film.
+
+Q: What is a server?
+A: A server is a computer that sends data or pages to other computers.
+
+Q: What is a shader?
+A: A shader is a small program that controls how a game or 3D picture shows light and color.
+
+Q: What is software?
+A: Software is the programs and code that tell a computer what to do.
+
+Q: What is a sprite?
+A: A sprite is a small 2D picture used in a game.
+
+Q: What is syntax?
+A: Syntax is the set of rules for how code or language must be written.
+
+Q: What is a texture?
+A: A texture is the look and feel of a surface, or a picture put on a 3D object in a game.
+
+Q: What is a variable?
+A: A variable is a named box in code that stores a value.

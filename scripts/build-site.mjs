@@ -16,7 +16,7 @@ const TRAINING_DIR = path.join(ROOT, "training-data");
 const DOCS_DIR = path.join(ROOT, "docs");
 
 const MAX_FILE_BYTES = 4_000_000;
-const MAX_TOTAL_CHARS = 2_000_000;
+const MAX_TOTAL_CHARS = 15_000_000;
 
 async function readTrainingFiles() {
   const entries = await readdir(TRAINING_DIR, { withFileTypes: true });
