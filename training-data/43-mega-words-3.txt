@@ -1,0 +1,148 @@
+(Common adjectives Joe knows.)
+
+Q: What does good mean?
+A: Good means nice, right or of high quality.
+
+Q: What does new mean?
+A: New means made or seen for the first time, or not old.
+
+Q: What does first mean?
+A: First means coming before all others in order or time.
+
+Q: What does last mean?
+A: Last means coming after all others, or final.
+
+Q: What does long mean?
+A: Long means measuring a lot from end to end, or lasting a lot of time.
+
+Q: What does great mean?
+A: Great means very good, big or important.
+
+Q: What does little mean?
+A: Little means small, or a small amount.
+
+Q: What does own mean?
+A: Own means belonging to yourself.
+
+Q: What does other mean?
+A: Other means different from the one already mentioned.
+
+Q: What does old mean?
+A: Old means having lived or existed for a long time.
+
+Q: What does big mean?
+A: Big means large in size.
+
+Q: What does high mean?
+A: High means far above the ground, or large in amount.
+
+Q: What does different mean?
+A: Different means not the same.
+
+Q: What does small mean?
+A: Small means little in size.
+
+Q: What does large mean?
+A: Large means big in size.
+
+Q: What does next mean?
+A: Next means coming right after this one.
+
+Q: What does early mean?
+A: Early means before the usual time, or near the start of something.
+
+Q: What does young mean?
+A: Young means having lived for only a short time.
+
+Q: What does important mean?
+A: Important means having a big effect or value.
+
+Q: What does few mean?
+A: Few means a small number.
+
+Q: What does public mean?
+A: Public means for all people to use or see, not private.
+
+Q: What does bad mean?
+A: Bad means not good.
+
+Q: What does same mean?
+A: Same means not different; exactly alike.
+
+Q: What does able mean?
+A: Able means having the skill or chance to do something.
+
+Q: What does bright mean?
+A: Bright means giving a lot of light, or very smart.
+
+Q: What does dark mean?
+A: Dark means with little or no light. Dark can also mean a deep color.
+
+Q: What does fast mean?
+A: Fast means moving or happening quickly.
+
+Q: What does slow mean?
+A: Slow means not fast.
+
+Q: What does loud mean?
+A: Loud means making a lot of sound.
+
+Q: What does quiet mean?
+A: Quiet means making little or no sound.
+
+Q: What does warm mean?
+A: Warm means a little hot, but not too hot.
+
+Q: What does cold mean?
+A: Cold means having a low temperature.
+
+Q: What does soft mean?
+A: Soft means easy to press or touch, not hard.
+
+Q: What does hard mean?
+A: Hard means firm and not soft. It can also mean difficult.
+
+Q: What does smooth mean?
+A: Smooth means flat and even, with no bumps.
+
+Q: What does rough mean?
+A: Rough means not smooth, with bumps or a hard feel.
+
+Q: What does sharp mean?
+A: Sharp means having a fine edge that can cut.
+
+Q: What does dull mean?
+A: Dull means not sharp. It can also mean not interesting.
+
+Q: What does clean mean?
+A: Clean means free of dirt.
+
+Q: What does dirty mean?
+A: Dirty means covered in dirt.
+
+Q: What does empty mean?
+A: Empty means having nothing inside.
+
+Q: What does full mean?
+A: Full means holding as much as it can.
+
+Q: What does heavy mean?
+A: Heavy means weighing a lot.
+
+Q: What does light mean?
+A: Light means not heavy. It can also mean bright or pale.
+
+Q: What does strong mean?
+A: Strong means having a lot of power or force.
+
+Q: What does weak mean?
+A: Weak means having little power or force.
+
+Q: What does strange mean?
+A: Strange means unusual or hard to understand.
+
+Q: What does familiar mean?
+A: Familiar means known to you or easy to recognize.
+
+Q: What does ancient mean?
+A: Ancient means very old.

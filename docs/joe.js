@@ -18,7 +18,7 @@
  */
 
 const MAX_SENTENCES = 60_000;
-const MAX_PAIRS = 30_000;
+const MAX_PAIRS = 130_000;
 const MAX_SENTENCE_CHARS = 400;
 const MAX_CANDIDATES = 4_000;
 const MAX_REPLY_CHARS = 700;
@@ -344,6 +344,28 @@ function addTransition(map, context, next) {
   nextMap.set(next, (nextMap.get(next) || 0) + 1);
 }
 
+function unknownNote(words) {
+  if (!words.length) return "";
+  const quoted = words.map((w) => `"${w}"`);
+  const list =
+    quoted.length === 1
+      ? quoted[0]
+      : `${quoted.slice(0, -1).join(", ")} and ${quoted[quoted.length - 1]}`;
+  return quoted.length === 1
+    ? `I do not recognize the word ${list}. `
+    : `I do not recognize these words: ${list}. `;
+}
+
+function knownVariant(word, known) {
+  if (word.length > 3 && word.endsWith("s") && known.has(word.slice(0, -1))) return true;
+  if (word.length > 4 && word.endsWith("es") && known.has(word.slice(0, -2))) return true;
+  if (word.length > 5 && word.endsWith("ies") && known.has(`${word.slice(0, -3)}y`)) return true;
+  if (word.length > 5 && word.endsWith("ed") && (known.has(word.slice(0, -2)) || known.has(word.slice(0, -1)))) return true;
+  if (word.length > 6 && word.endsWith("ing") && (known.has(word.slice(0, -3)) || known.has(`${word.slice(0, -3)}e`))) return true;
+  if (word.length > 5 && word.endsWith("ly") && known.has(word.slice(0, -2))) return true;
+  return false;
+}
+
 export class JoeModelCore {
   constructor() {
     this.state = null;
@@ -460,6 +482,13 @@ export class JoeModelCore {
       }
     }
 
+    const knownWords = new Set();
+    for (const token of vocab) {
+      for (const piece of token.toLowerCase().split(/[^a-z0-9]+/)) {
+        if (piece.length >= 2) knownWords.add(piece);
+      }
+    }
+
     this.state = {
       ready: list.length > 0,
       fileNames,
@@ -468,6 +497,8 @@ export class JoeModelCore {
       wordIndex,
       order1,
       order2,
+      vocab,
+      knownWords,
       words: vocab.size,
       chars,
     };
@@ -491,6 +522,22 @@ export class JoeModelCore {
 
   /* ----- Answering ----- */
 
+  unknownWords(text) {
+    const state = this.state;
+    if (!state || !state.ready) return [];
+    const known = state.knownWords;
+    const raw = String(text || "").toLowerCase().match(/[a-z]+/g) || [];
+    const out = [];
+    const seen = new Set();
+    for (const word of raw) {
+      if (word.length < 2 || seen.has(word)) continue;
+      if (known.has(word) || knownVariant(word, known)) continue;
+      seen.add(word);
+      out.push(word);
+    }
+    return out;
+  }
+
   reply(userText) {
     const state = this.state;
     const input = String(userText || "").trim();
@@ -507,6 +554,8 @@ export class JoeModelCore {
       return { reply: "I only understand words and numbers. Try a real message.", source: "empty" };
     }
 
+    const unknown = this.unknownWords(input);
+    const note = unknownNote(unknown);
     const inWords = new Set(norm.split(" ").filter(Boolean));
     const inCompact = norm.replace(/ /g, "");
     const inBigrams = bigramSet(inCompact);
@@ -548,10 +597,32 @@ export class JoeModelCore {
     }
 
     if (bestPair && bestPairScore >= QA_THRESHOLD) {
+      let trustworthy = true;
+      if (unknown.length) {
+        const unknownSet = new Set(unknown);
+        const knownInput = new Set([...inWords].filter((w) => !unknownSet.has(w)));
+        let shares = false;
+        for (const w of bestPair.words) {
+          if (knownInput.has(w) && !STOP_WORDS.has(w)) {
+            shares = true;
+            break;
+          }
+        }
+        const allPairWordsKnown = [...bestPair.words].every((w) => knownInput.has(w));
+        trustworthy = shares || allPairWordsKnown;
+      }
+      if (trustworthy) {
+        return {
+          reply: note + bestPair.answer,
+          source: "qa",
+          score: Number(bestPairScore.toFixed(3)),
+          unknown,
+        };
+      }
       return {
-        reply: bestPair.answer,
-        source: "qa",
-        score: Number(bestPairScore.toFixed(3)),
+        reply: `${note}I do not know how to answer that yet.`,
+        source: "unknown-words",
+        unknown,
       };
     }
 
@@ -581,12 +652,22 @@ export class JoeModelCore {
       }
     }
 
-    if (bestSentence && bestSentenceScore >= SENTENCE_THRESHOLD) {
+    if (bestSentence && bestSentenceScore >= SENTENCE_THRESHOLD && !unknown.length) {
       const tokens = this.continueTokens(bestSentence.tokens, 18);
       return {
-        reply: cleanReply(detokenize(tokens)),
+        reply: note + cleanReply(detokenize(tokens)),
         source: "memory",
         score: Number(bestSentenceScore.toFixed(3)),
+        unknown,
+      };
+    }
+
+    // Unknown words and no good match: say which words were not recognized.
+    if (unknown.length) {
+      return {
+        reply: `${note}I do not know how to answer that yet.`,
+        source: "unknown-words",
+        unknown,
       };
     }
 

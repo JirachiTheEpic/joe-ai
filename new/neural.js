@@ -16,14 +16,33 @@ import { JoeModelCore, NO_DATA_MESSAGE } from "./joe.js";
 
 const DIM = 24;
 const HID = 48;
-const EPOCHS = 18;
-const NEG = 6;
+const EPOCHS = 3;
+const NEG = 2;
 const LR = 0.12;
 const TEMP = 0.12;
-const MAX_WORDS = 8000;
-const MAX_VOCAB = 12000;
+const MAX_WORDS = 160000;
+const MAX_VOCAB = 350000;
 
 const SCORE_THRESHOLD = 0.42;
+
+function unknownNote(words) {
+  if (!words.length) return "";
+  const quoted = words.map((w) => `"${w}"`);
+  const list =
+    quoted.length === 1
+      ? quoted[0]
+      : `${quoted.slice(0, -1).join(", ")} and ${quoted[quoted.length - 1]}`;
+  return quoted.length === 1
+    ? `I do not recognize the word ${list}. `
+    : `I do not recognize these words: ${list}. `;
+}
+
+function stripUnknownNote(text) {
+  return String(text).replace(
+    /^I do not recognize (?:the word "[^"]+"|these words: (?:\"[^\"]+\"(?:, | and )?)+)\. /,
+    "",
+  );
+}
 const NEURAL_WEIGHT = 0.55;
 const LEXICAL_WEIGHT = 0.45;
 
@@ -425,12 +444,17 @@ export class NeuralJoe {
     }
 
     const params = vocabSize * DIM + HID * DIM + HID;
+    const knownWords = new Set();
+    for (const key of vocab.keys()) {
+      if (!key.startsWith("^")) knownWords.add(key);
+    }
     this.state = {
       ready: n > 0,
       fileNames,
       pairs,
       chars,
       words: wordCount,
+      knownWords,
       answerVecs,
       lexIndex,
       net,
@@ -458,6 +482,23 @@ export class NeuralJoe {
     };
   }
 
+  unknownWords(text) {
+    const state = this.state;
+    if (!state || !state.ready) return [];
+    const known = state.knownWords;
+    const raw = String(text || "").toLowerCase().match(/[a-z]+/g) || [];
+    const out = [];
+    const seen = new Set();
+    for (const word of raw) {
+      if (word.length < 2 || seen.has(word)) continue;
+      const stem = word.length > 3 && word.endsWith("s") && !word.endsWith("ss") ? word.slice(0, -1) : word;
+      if (known.has(word) || known.has(stem)) continue;
+      seen.add(word);
+      out.push(word);
+    }
+    return out;
+  }
+
   reply(userText) {
     const state = this.state;
     const input = String(userText || "").trim();
@@ -468,12 +509,15 @@ export class NeuralJoe {
       return { reply: "Say something and I will answer.", source: "empty" };
     }
 
+    const unknown = this.unknownWords(input);
+    const note = unknownNote(unknown);
+
     const ids = this.features(words(input));
     if (ids.length === 1 && ids[0] === 0) {
       return {
-        reply:
-          "I do not know that word yet. Ask me about something in my training data, like Tow Mater, Krys, popcorn or an animal.",
+        reply: `${note}I do not know what that means yet. Ask me about something in my training data, like Tow Mater, Krys, popcorn or an animal.`,
         source: "unknown",
+        unknown,
       };
     }
     const u = new Float32Array(HID);
@@ -520,15 +564,31 @@ export class NeuralJoe {
 
     // If the keyword matcher is very sure about an exact question, trust it.
     if (oldReply && oldReply.source === "qa" && oldReply.score >= 0.9 && bestScore < 0.75) {
-      return { reply: oldReply.reply, source: "keywords", score: oldReply.score };
+      return {
+        reply: note + stripUnknownNote(oldReply.reply),
+        source: "keywords",
+        score: oldReply.score,
+        unknown,
+      };
     }
 
-    if (best >= 0 && bestScore >= SCORE_THRESHOLD) {
+    // With unknown words, only answer when the network is very sure.
+    if (best >= 0 && bestScore >= (unknown.length ? 0.85 : SCORE_THRESHOLD)) {
       return {
-        reply: state.pairs[best].answer,
+        reply: note + state.pairs[best].answer,
         source: "neural",
         score: Number(bestScore.toFixed(3)),
         cosine: Number(bestNeural.toFixed(3)),
+        unknown,
+      };
+    }
+
+    if (unknown.length) {
+      return {
+        reply: `${note}I do not know how to answer that yet.`,
+        source: "unknown-words",
+        score: Number(bestScore.toFixed(3)),
+        unknown,
       };
     }
 

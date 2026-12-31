@@ -1,0 +1,151 @@
+(Science words Joe knows.)
+
+Q: What is an atom?
+A: An atom is the smallest basic unit of matter.
+
+Q: What is an axis?
+A: An axis is an imaginary line that something turns around, or a line on a graph.
+
+Q: What is a biome?
+A: A biome is a large area with its own climate and living things, like a desert or a rainforest.
+
+Q: What is carbon?
+A: Carbon is a chemical element found in all living things, like coal, diamond and wood.
+
+Q: What is a cell?
+A: A cell is the smallest building block of living things.
+
+Q: What is climate?
+A: Climate is the usual weather of a place over many years.
+
+Q: What is a comet?
+A: A comet is a ball of ice and rock that has a long bright tail in space.
+
+Q: What is a core?
+A: A core is the middle part of something, like the center of the Earth or an apple.
+
+Q: What is a crystal?
+A: A crystal is a solid with a regular shape and flat sides, like salt or quartz.
+
+Q: What is a current?
+A: A current is a steady flow of water, air or electricity.
+
+Q: What is an eclipse?
+A: An eclipse is when one space object blocks the light of another, like the Moon covering the Sun.
+
+Q: What is an ecosystem?
+A: An ecosystem is all the living things in an area and how they live with the land, water and air.
+
+Q: What is energy?
+A: Energy is the power to do work, move things or make heat and light.
+
+Q: What is entropy?
+A: Entropy is a measure of how messy or spread out energy is. Things tend to become more disordered over time.
+
+Q: What is the equator?
+A: The equator is an imaginary line around the middle of the Earth.
+
+Q: What is erosion?
+A: Erosion is when wind, water or ice slowly wears away rocks and soil.
+
+Q: What is a galaxy?
+A: A galaxy is a huge group of stars, gas and dust. Our galaxy is the Milky Way.
+
+Q: What is gravity?
+A: Gravity is the force that pulls things toward each other. It keeps us on the ground.
+
+Q: What is a habitat?
+A: A habitat is the home of an animal or plant.
+
+Q: What is a horizon?
+A: The horizon is the line where the sky seems to meet the land or sea.
+
+Q: What is an isotope?
+A: An isotope is a form of an element with a different number of neutrons.
+
+Q: What is a laser?
+A: A laser is a strong, narrow beam of light.
+
+Q: What is magma?
+A: Magma is hot melted rock under the ground.
+
+Q: What is mass?
+A: Mass is the amount of matter in an object.
+
+Q: What is matter?
+A: Matter is everything that has mass and takes up space, like solids, liquids and gases.
+
+Q: What is a meteor?
+A: A meteor is a piece of space rock that burns bright in the sky, often called a shooting star.
+
+Q: What is a molecule?
+A: A molecule is a small group of atoms joined together, like one water molecule.
+
+Q: What is a nebula?
+A: A nebula is a big cloud of gas and dust in space.
+
+Q: What is a neuron?
+A: A neuron is a nerve cell that carries signals in the brain and body.
+
+Q: What is an orbit?
+A: An orbit is the curved path something takes around a bigger object, like a planet around the Sun.
+
+Q: What is oxygen?
+A: Oxygen is a gas in the air that people and animals need to breathe.
+
+Q: What is a particle?
+A: A particle is a very tiny piece of matter, like an atom or an electron.
+
+Q: What is a planet?
+A: A planet is a large round object that moves around a star.
+
+Q: What is plasma?
+A: Plasma is a hot gas full of charged particles, like inside a star.
+
+Q: What is a prism?
+A: A prism is a glass shape that splits light into a rainbow of colors.
+
+Q: What is a proton?
+A: A proton is a small particle with a positive charge inside an atom's nucleus.
+
+Q: What is a pulsar?
+A: A pulsar is a spinning neutron star that sends out regular beams of radio waves.
+
+Q: What is quantum?
+A: Quantum describes the very small world of atoms and particles, where energy comes in tiny packets.
+
+Q: What is radiation?
+A: Radiation is energy that travels as waves or tiny particles, like light or heat.
+
+Q: What is a reef?
+A: A reef is a ridge under water made of rock or coral.
+
+Q: What is a satellite?
+A: A satellite is an object that orbits a planet. Some are natural like the Moon; some are machines.
+
+Q: What is a spectrum?
+A: A spectrum is the range of colors in light, like a rainbow.
+
+Q: What is a spore?
+A: A spore is a tiny part of a plant or fungus that can grow into a new one.
+
+Q: What does tectonic mean?
+A: Tectonic describes the moving plates of the Earth's surface that cause earthquakes and volcanoes.
+
+Q: What does thermal mean?
+A: Thermal means about heat.
+
+Q: What is a tide?
+A: A tide is the regular rise and fall of the sea caused by the Moon and Sun.
+
+Q: What is a vacuum?
+A: A vacuum is a space with no air or matter in it.
+
+Q: What is velocity?
+A: Velocity is speed in a certain direction.
+
+Q: What is a volcano?
+A: A volcano is a mountain with an opening that can throw out hot lava, ash and gas.
+
+Q: What is a vortex?
+A: A vortex is a spinning mass of air or water, like a whirlwind.
