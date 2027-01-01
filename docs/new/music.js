@@ -13,7 +13,6 @@
 const PPQ = 480;
 
 const MELODIC_CHANNELS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15];
-const WAVES = ["square", "sawtooth", "triangle", "sine"];
 const BPM_SET = [24, 37, 53, 68, 79, 92, 103, 118, 131, 147, 166, 189, 214, 242, 277, 331, 360];
 const STEP_SECONDS = [0.04, 0.06, 0.08, 0.11, 0.14, 0.17, 0.2, 0.25, 0.3, 0.36, 0.44, 0.55, 0.7, 0.85, 1];
 const SIGNATURES = [1, 2, 3, 4, 5, 6, 7, 9, 11, 13, 15];
@@ -232,7 +231,7 @@ export function composeSong(promptOrTitle, seedInput) {
           note,
           vel,
           drum,
-          wave: WAVES[(program[ch] + ch) % WAVES.length],
+          family: drum ? 0 : Math.min(15, program[ch] >> 3),
           detune: drum ? 0 : randInt(rand, -70, 70),
         });
       }
@@ -289,16 +288,243 @@ export function songFileName(title) {
 
 /* ---------- Browser playback (Web Audio, no samples) ---------- */
 
+// General MIDI has 16 instrument families (8 programs each): piano, bells,
+// organ, guitar, bass, strings, ensemble, brass, reed, pipe, synth lead,
+// synth pad, synth effects, ethnic, percussive and sound effects. Joe plays
+// each family with a different Web Audio voice.
 let sharedCtx = null;
 let noiseBuffer = null;
 let playback = null;
+let periodicCache = new Map();
 
 function getAudio() {
   if (sharedCtx) return sharedCtx;
   const Ctor = window.AudioContext || window.webkitAudioContext;
   if (!Ctor) return null;
   sharedCtx = new Ctor();
+  periodicCache = new Map();
   return sharedCtx;
+}
+
+function pulseHarmonics(duty, count) {
+  const out = [];
+  for (let i = 1; i < count; i += 1) {
+    out.push((2 / (i * Math.PI)) * Math.sin(Math.PI * i * duty));
+  }
+  return out;
+}
+
+function makePeriodic(ctx, key, harmonics) {
+  if (periodicCache.has(key)) return periodicCache.get(key);
+  let wave = null;
+  if (typeof ctx.createPeriodicWave === "function") {
+    const size = harmonics.length + 1;
+    const real = new Float32Array(size);
+    const imag = new Float32Array(size);
+    harmonics.forEach((value, index) => {
+      imag[index + 1] = value;
+    });
+    try {
+      wave = ctx.createPeriodicWave(real, imag);
+    } catch {
+      wave = null;
+    }
+  }
+  periodicCache.set(key, wave);
+  return wave;
+}
+
+// Fast-decaying families cut their notes short, like a pluck or a hit.
+function voiceShape(family) {
+  switch (family) {
+    case 0:
+    case 3:
+    case 13:
+      return { pluck: 0.5, attack: 0.004 };
+    case 1:
+      return { pluck: 0.8, attack: 0.003 };
+    case 14:
+      return { pluck: 0.14, attack: 0.002 };
+    case 15:
+      return { pluck: 0.6, attack: 0.005 };
+    case 5:
+    case 11:
+      return { attack: 0.09 };
+    case 6:
+      return { attack: 0.06 };
+    case 7:
+    case 9:
+      return { attack: 0.03 };
+    case 8:
+      return { attack: 0.02 };
+    default:
+      return { attack: 0.006 };
+  }
+}
+
+function scheduleVoice(ctx, dest, n, start, end, noise, push) {
+  const family = Math.max(0, Math.min(15, n.family | 0));
+  const shape = voiceShape(family);
+  if (shape.pluck) end = Math.min(end, start + shape.pluck);
+  end = Math.max(end, start + 0.05);
+
+  const freq = 440 * Math.pow(2, (n.note - 69) / 12);
+  const peak = Math.max(0.03, (n.vel / 127) * 0.5);
+  const out = ctx.createGain();
+  out.gain.setValueAtTime(0.0001, start);
+  out.gain.linearRampToValueAtTime(peak, start + shape.attack);
+  out.gain.exponentialRampToValueAtTime(0.0001, end);
+  out.connect(dest);
+  push(out);
+
+  const osc = (type, f, level = 1, detune = 0, vibrato = 0, vibratoRate = 5.5, wave = null) => {
+    const node = ctx.createOscillator();
+    if (wave && typeof node.setPeriodicWave === "function") node.setPeriodicWave(wave);
+    else node.type = type;
+    node.frequency.setValueAtTime(Math.max(1, f), start);
+    node.detune.setValueAtTime((n.detune || 0) * 0.3 + detune, start);
+    let target = node;
+    if (level !== 1) {
+      const g = ctx.createGain();
+      g.gain.value = level;
+      node.connect(g);
+      target = g;
+      push(g);
+    }
+    if (vibrato) {
+      const lfo = ctx.createOscillator();
+      lfo.type = "sine";
+      lfo.frequency.setValueAtTime(vibratoRate, start);
+      const depth = ctx.createGain();
+      depth.gain.setValueAtTime(vibrato, start);
+      lfo.connect(depth);
+      depth.connect(node.detune);
+      lfo.start(start);
+      lfo.stop(end + 0.03);
+      push(lfo, depth);
+    }
+    target.connect(out);
+    node.start(start);
+    node.stop(end + 0.03);
+    push(node);
+  };
+
+  const fm = (ratio, index, level = 1) => {
+    const carrier = ctx.createOscillator();
+    carrier.type = "sine";
+    carrier.frequency.setValueAtTime(Math.max(1, freq), start);
+    const mod = ctx.createOscillator();
+    mod.type = "sine";
+    mod.frequency.setValueAtTime(Math.max(1, freq * ratio), start);
+    const modGain = ctx.createGain();
+    modGain.gain.setValueAtTime(freq * index, start);
+    mod.connect(modGain);
+    modGain.connect(carrier.frequency);
+    let target = carrier;
+    if (level !== 1) {
+      const g = ctx.createGain();
+      g.gain.value = level;
+      carrier.connect(g);
+      target = g;
+      push(g);
+    }
+    target.connect(out);
+    mod.start(start);
+    mod.stop(end + 0.03);
+    carrier.start(start);
+    carrier.stop(end + 0.03);
+    push(mod, modGain, carrier);
+  };
+
+  const noiseHit = (rate, level) => {
+    if (!noise) return;
+    const src = ctx.createBufferSource();
+    src.buffer = noise;
+    src.playbackRate.value = rate;
+    const g = ctx.createGain();
+    g.gain.value = level;
+    src.connect(g);
+    g.connect(out);
+    src.start(start);
+    src.stop(end + 0.03);
+    push(src, g);
+  };
+
+  switch (family) {
+    case 1: // Chromatic percussion: FM bells.
+      fm(3.5, 2.4);
+      break;
+    case 2: { // Organ: stacked harmonics.
+      const organ = makePeriodic(ctx, "organ", [1, 0.7, 0.45, 0.55, 0.2, 0.3, 0.12, 0.2]);
+      if (organ) osc("triangle", freq, 1, 0, 0, 0, organ);
+      else osc("triangle", freq);
+      osc("triangle", freq * 2, 0.18);
+      break;
+    }
+    case 3: // Guitar: plucked saw plus octave.
+      osc("sawtooth", freq);
+      osc("triangle", freq * 2, 0.35);
+      break;
+    case 4: // Bass: square with a sub sine.
+      osc("square", freq);
+      osc("sine", freq / 2, 0.8);
+      break;
+    case 5: // Strings: two saws with vibrato.
+      osc("sawtooth", freq, 1, 0, 20);
+      osc("sawtooth", freq, 0.5, 8, 20);
+      break;
+    case 6: // Ensemble: three detuned saws.
+      osc("sawtooth", freq, 0.45, -16);
+      osc("sawtooth", freq, 0.45, 0);
+      osc("sawtooth", freq, 0.45, 16);
+      break;
+    case 7: // Brass: saw plus square with a small wobble.
+      osc("sawtooth", freq, 1, 0, 6);
+      osc("square", freq, 0.3);
+      break;
+    case 8: { // Reed: narrow pulse wave with vibrato.
+      const reed = makePeriodic(ctx, "reed", pulseHarmonics(0.28, 24));
+      if (reed) osc("square", freq, 1, 0, 14, 5.2, reed);
+      else osc("square", freq, 1, 0, 14);
+      break;
+    }
+    case 9: // Pipe: soft sine with wide vibrato.
+      osc("sine", freq, 1, 0, 26, 4.8);
+      osc("triangle", freq, 0.2);
+      break;
+    case 10: { // Synth lead: very narrow pulse plus detuned saw.
+      const lead = makePeriodic(ctx, "lead", pulseHarmonics(0.12, 24));
+      if (lead) osc("square", freq, 1, -8, 0, 0, lead);
+      else osc("square", freq, 1, -8);
+      osc("sawtooth", freq, 0.3, 12);
+      break;
+    }
+    case 11: // Synth pad: detuned triangles and an octave sine.
+      osc("triangle", freq, 0.6, -10);
+      osc("triangle", freq, 0.6, 10);
+      osc("sine", freq * 2, 0.2);
+      break;
+    case 12: // Synth effects: two FM stacks with odd ratios.
+      fm(7.13, 4);
+      fm(1.41, 1.5, 0.4);
+      break;
+    case 13: // Ethnic: bright pluck.
+      osc("triangle", freq);
+      osc("sine", freq * 2, 0.4);
+      break;
+    case 14: // Percussive: tiny blip with a noise hit.
+      osc("square", freq, 0.7);
+      noiseHit(2.6, 0.35);
+      break;
+    case 15: // Sound effects: screaming FM plus noise.
+      fm(1.414, 6);
+      noiseHit(0.8 + (n.note / 127) * 2, 0.5);
+      break;
+    default: // 0 Piano: triangle with a quiet octave square.
+      osc("triangle", freq);
+      osc("square", freq * 2, 0.25);
+      break;
+  }
 }
 
 export function playSong(song) {
@@ -326,35 +552,31 @@ export function playSong(song) {
   master.connect(ctx.destination);
 
   const sources = [];
+  const push = (...nodes) => {
+    for (const node of nodes) sources.push(node);
+  };
   const t0 = ctx.currentTime + 0.12;
 
   for (const n of song.notes) {
     const start = t0 + Math.max(0, n.sec);
     const end = start + Math.max(0.05, n.dur);
-    const gain = ctx.createGain();
-    const peak = Math.max(0.03, (n.vel / 127) * 0.55);
-    gain.gain.setValueAtTime(0.0001, start);
-    gain.gain.linearRampToValueAtTime(peak, start + 0.006);
-    gain.gain.exponentialRampToValueAtTime(0.0001, end);
-    gain.connect(master);
 
     if (n.drum) {
+      const gain = ctx.createGain();
+      const peak = Math.max(0.03, (n.vel / 127) * 0.55);
+      gain.gain.setValueAtTime(0.0001, start);
+      gain.gain.linearRampToValueAtTime(peak, start + 0.006);
+      gain.gain.exponentialRampToValueAtTime(0.0001, end);
+      gain.connect(master);
       const src = ctx.createBufferSource();
       src.buffer = noiseBuffer;
       src.playbackRate.value = 0.35 + (n.note / 127) * 3.2;
       src.connect(gain);
       src.start(start);
       src.stop(end + 0.02);
-      sources.push(src, gain);
+      push(src, gain);
     } else {
-      const osc = ctx.createOscillator();
-      osc.type = WAVES.includes(n.wave) ? n.wave : "square";
-      osc.frequency.setValueAtTime(440 * Math.pow(2, (n.note - 69) / 12), start);
-      osc.detune.setValueAtTime(n.detune || 0, start);
-      osc.connect(gain);
-      osc.start(start);
-      osc.stop(end + 0.02);
-      sources.push(osc, gain);
+      scheduleVoice(ctx, master, n, start, end, noiseBuffer, push);
     }
   }
 
