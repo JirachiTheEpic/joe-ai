@@ -13,25 +13,24 @@
 const PPQ = 480;
 
 const MELODIC_CHANNELS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15];
-const BPM_SET = [24, 37, 53, 68, 79, 92, 103, 118, 131, 147, 166, 189, 214, 242, 277, 331, 360];
-const STEP_SECONDS = [0.04, 0.06, 0.08, 0.11, 0.14, 0.17, 0.2, 0.25, 0.3, 0.36, 0.44, 0.55, 0.7, 0.85, 1];
-const SIGNATURES = [1, 2, 3, 4, 5, 6, 7, 9, 11, 13, 15];
 
-const TITLE_A = [
-  "Wet", "Soggy", "Burnt", "Lumpy", "Sticky", "Broken", "Screaming", "Sad",
-  "Haunted", "Sweaty", "Crunchy", "Melted", "Rusty", "Beige", "Desperate",
-  "Moldy", "Suspicious", "Unpaid",
+// Joe builds every song from scratch in the browser with random numbers. He
+// does not pick tempos, step lengths, time signatures or titles from fixed
+// lists. These small letter and note tables only build new words and names.
+const NAME_START = [
+  "b", "br", "ch", "d", "dr", "f", "fl", "g", "gl", "gr", "h", "j", "k", "kr",
+  "l", "m", "n", "p", "pl", "pr", "qu", "r", "s", "sh", "sk", "sl", "sn", "st",
+  "t", "th", "tr", "v", "w", "z", "zh",
 ];
-const TITLE_B = [
-  "Toast", "Pigeon", "Lawnmower", "Gremlin", "Toaster", "Sock", "Puddle",
-  "Raccoon", "Oven", "Dentist", "Mop", "Tax Form", "Potato", "Spoon",
-  "Chainsaw", "Waffle", "Forklift", "Lizard",
+const NAME_VOWEL = [
+  "a", "e", "i", "o", "u", "ai", "ea", "ee", "ia", "oo", "ou", "y",
+  "a", "e", "i", "o", "u",
 ];
-const TITLE_C = [
-  "in B Flat", "in D Minor", "in F# Major", "in C", "in G", "in E",
-  "in A Flat", "in B", "in A", "in D", "(Live)", "(Remix)", "(Unplugged)",
-  "Opus 1", "No. 7", "Suite",
+const NAME_END = [
+  "b", "ck", "d", "f", "g", "k", "l", "m", "n", "nd", "ng", "p", "r", "rk",
+  "s", "sh", "st", "t", "th", "x", "z",
 ];
+const NOTE_NAMES = ["A", "A#", "B", "C", "C#", "D", "D#", "E", "F", "F#", "G", "G#"];
 
 const MUSIC_NOUN =
   /\b(?:music|song|songs|tune|tunes|melody|melodies|midi|jingle|anthem|track|tracks|beat|beats|album|symphony|noise)\b/;
@@ -65,6 +64,16 @@ function pick(rand, list) {
 
 function randInt(rand, min, max) {
   return min + Math.floor(rand() * (max - min + 1));
+}
+
+function makeWord(rand) {
+  const syllables = randInt(rand, 2, 4);
+  let word = "";
+  for (let i = 0; i < syllables; i += 1) {
+    word += pick(rand, NAME_START) + pick(rand, NAME_VOWEL);
+    if (rand() < 0.45 || i === syllables - 1) word += pick(rand, NAME_END);
+  }
+  return word.charAt(0).toUpperCase() + word.slice(1);
 }
 
 /* ---------- Chat commands ---------- */
@@ -138,7 +147,14 @@ export function composeSong(promptOrTitle, seedInput) {
     ? seedInput >>> 0
     : (hash(prompt) ^ Math.floor(Math.random() * 0xffffffff)) >>> 0;
   const rand = mulberry32(seed);
-  const title = `${pick(rand, TITLE_A)} ${pick(rand, TITLE_B)} ${pick(rand, TITLE_C)}`;
+  const titleSuffix = pick(rand, [
+    "",
+    ` in ${pick(rand, NOTE_NAMES)} ${pick(rand, ["major", "minor", "flat", "sharp", "doom"])}`,
+    ` (${randInt(rand, 120, 999)} BPM)`,
+    ` Op. ${randInt(rand, 1, 99999)}`,
+    ` (${pick(rand, ["Live", "Remix", "Unplugged", "Rushed", "Sloppy", "Fast", "Loud", "Broken"])})`,
+  ]);
+  const title = `${makeWord(rand)} ${makeWord(rand)}${titleSuffix}`;
 
   const events = [];
   const notes = [];
@@ -166,23 +182,23 @@ export function composeSong(promptOrTitle, seedInput) {
     pushEvent(0, 2, [0xc0 | ch, program[ch]]);
   }
 
-  let bpm = pick(rand, BPM_SET);
+  let bpm = Math.round(150 + rand() * 570); // 150 to 720 BPM: fast.
   tempoAt(0, bpm);
-  timeSigAt(0, pick(rand, SIGNATURES), pick(rand, [0, 1, 2, 3, 4, 5]));
+  timeSigAt(0, randInt(rand, 1, 15), randInt(rand, 0, 5));
 
   let tick = 0;
   let sec = 0;
   let step = 0;
-  const targetSec = 18 + rand() * 16;
-  const stepLimit = 320;
+  const targetSec = 12 + rand() * 12;
+  const stepLimit = 400;
 
-  while (sec < targetSec && step < stepLimit) {
-    if (step > 0 && rand() < 0.24) {
-      bpm = pick(rand, BPM_SET);
+  while (sec < targetSec && step < stepLimit && notes.length < 360) {
+    if (step > 0 && rand() < 0.3) {
+      bpm = Math.round(100 + rand() * 680); // jumps from 100 to 780 BPM.
       tempoAt(tick, bpm);
     }
-    if (rand() < 0.12) {
-      timeSigAt(tick, pick(rand, SIGNATURES), pick(rand, [1, 2, 3, 4, 5]));
+    if (rand() < 0.14) {
+      timeSigAt(tick, randInt(rand, 1, 15), randInt(rand, 0, 5));
     }
     if (rand() < 0.3) {
       const ch = pick(rand, MELODIC_CHANNELS);
@@ -201,8 +217,8 @@ export function composeSong(promptOrTitle, seedInput) {
       pushEvent(tick, 2, [0xe0 | ch, bend & 0x7f, (bend >> 7) & 0x7f]);
     }
 
-    // Steps have a real time length, so even a 24 BPM song has many notes.
-    const stepSec = pick(rand, STEP_SECONDS);
+    // Steps are random real seconds, mostly very short so the song feels fast.
+    const stepSec = 0.025 + Math.pow(rand(), 2.2) * 0.4;
     const stepTicks = Math.max(6, Math.round(((stepSec * bpm) / 60) * PPQ));
 
     if (rand() >= 0.14) {
@@ -232,6 +248,8 @@ export function composeSong(promptOrTitle, seedInput) {
           vel,
           drum,
           family: drum ? 0 : Math.min(15, program[ch] >> 3),
+          variant: drum ? 0 : program[ch] & 7,
+          program: drum ? 0 : program[ch],
           detune: drum ? 0 : randInt(rand, -70, 70),
         });
       }
@@ -334,6 +352,15 @@ function makePeriodic(ctx, key, harmonics) {
   return wave;
 }
 
+// Each General MIDI program gets its own mix: 16 families times 8 variants
+// gives 128 instrument voices.
+const EXTRA_WAVES = ["sine", "square", "sawtooth", "triangle"];
+const FM_RATIOS = [0.5, 1, 1.41, 2, 3.5, 5.13, 7.13, 11.3];
+const FM_INDEX = [1.2, 1.8, 2.4, 3.2, 4.2, 5.5, 7, 9.5];
+const PULSE_DUTIES = [0.5, 0.38, 0.3, 0.25, 0.2, 0.15, 0.11, 0.07];
+const ATTACK_SCALE = [0.5, 0.7, 0.85, 1, 1.3, 1.7, 2.2, 3];
+const PLUCK_SCALE = [0.6, 0.75, 0.9, 1, 1.15, 1.3, 1.6, 2];
+
 // Fast-decaying families cut their notes short, like a pluck or a hit.
 function voiceShape(family) {
   switch (family) {
@@ -364,15 +391,19 @@ function voiceShape(family) {
 
 function scheduleVoice(ctx, dest, n, start, end, noise, push) {
   const family = Math.max(0, Math.min(15, n.family | 0));
+  const variant = Math.max(0, Math.min(7, n.variant | 0));
   const shape = voiceShape(family);
-  if (shape.pluck) end = Math.min(end, start + shape.pluck);
+  const attack = Math.max(0.002, shape.attack * ATTACK_SCALE[variant]);
+  if (shape.pluck) end = Math.min(end, start + shape.pluck * PLUCK_SCALE[variant]);
   end = Math.max(end, start + 0.05);
 
   const freq = 440 * Math.pow(2, (n.note - 69) / 12);
   const peak = Math.max(0.03, (n.vel / 127) * 0.5);
+  const extra = EXTRA_WAVES[variant % EXTRA_WAVES.length];
+  const spread = 8 + variant * 4;
   const out = ctx.createGain();
   out.gain.setValueAtTime(0.0001, start);
-  out.gain.linearRampToValueAtTime(peak, start + shape.attack);
+  out.gain.linearRampToValueAtTime(peak, start + attack);
   out.gain.exponentialRampToValueAtTime(0.0001, end);
   out.connect(dest);
   push(out);
@@ -451,78 +482,91 @@ function scheduleVoice(ctx, dest, n, start, end, noise, push) {
   };
 
   switch (family) {
-    case 1: // Chromatic percussion: FM bells.
-      fm(3.5, 2.4);
+    case 1: // Chromatic percussion: FM bells with a shifting ratio.
+      fm(FM_RATIOS[variant], FM_INDEX[variant]);
+      osc(extra, freq * 2, 0.12);
       break;
-    case 2: { // Organ: stacked harmonics.
-      const organ = makePeriodic(ctx, "organ", [1, 0.7, 0.45, 0.55, 0.2, 0.3, 0.12, 0.2]);
+    case 2: { // Organ: stacked harmonics, shifted per variant.
+      const base = [1, 0.7, 0.45, 0.55, 0.2, 0.3, 0.12, 0.2];
+      const harm = base.map((amp, i) =>
+        i === 0 ? 1 : base[(i + variant) % base.length] * (0.4 + variant * 0.1),
+      );
+      const organ = makePeriodic(ctx, `organ:${variant}`, harm);
       if (organ) osc("triangle", freq, 1, 0, 0, 0, organ);
       else osc("triangle", freq);
-      osc("triangle", freq * 2, 0.18);
+      osc(extra, freq * 2, 0.18);
       break;
     }
-    case 3: // Guitar: plucked saw plus octave.
+    case 3: // Guitar: plucked saw plus a second wave.
       osc("sawtooth", freq);
-      osc("triangle", freq * 2, 0.35);
+      osc(extra, freq * 2, 0.35, spread * 0.5);
       break;
-    case 4: // Bass: square with a sub sine.
-      osc("square", freq);
+    case 4: // Bass: square or saw with a sub sine and a soft layer.
+      osc(variant % 2 ? "sawtooth" : "square", freq);
       osc("sine", freq / 2, 0.8);
+      osc(extra, freq, 0.15, spread * 0.4);
       break;
-    case 5: // Strings: two saws with vibrato.
-      osc("sawtooth", freq, 1, 0, 20);
-      osc("sawtooth", freq, 0.5, 8, 20);
+    case 5: // Strings: vibrato saws and a soft extra wave.
+      osc("sawtooth", freq, 1, 0, 10 + variant * 3);
+      osc("sawtooth", freq, 0.5, spread * 0.5, 10 + variant * 3);
+      osc(extra, freq, 0.2, -spread);
       break;
-    case 6: // Ensemble: three detuned saws.
-      osc("sawtooth", freq, 0.45, -16);
-      osc("sawtooth", freq, 0.45, 0);
-      osc("sawtooth", freq, 0.45, 16);
+    case 6: // Ensemble: detuned saws with a wider spread per variant.
+      osc("sawtooth", freq, 0.4, -spread);
+      osc("sawtooth", freq, 0.4, 0);
+      osc("sawtooth", freq, 0.4, spread);
+      osc(extra, freq * 2, 0.15, spread * 0.5);
       break;
-    case 7: // Brass: saw plus square with a small wobble.
-      osc("sawtooth", freq, 1, 0, 6);
-      osc("square", freq, 0.3);
+    case 7: // Brass: saw plus square with a wobble.
+      osc("sawtooth", freq, 1, 0, 3 + variant * 2);
+      osc("square", freq, 0.3, spread * 0.5);
       break;
     case 8: { // Reed: narrow pulse wave with vibrato.
-      const reed = makePeriodic(ctx, "reed", pulseHarmonics(0.28, 24));
-      if (reed) osc("square", freq, 1, 0, 14, 5.2, reed);
-      else osc("square", freq, 1, 0, 14);
+      const duty = PULSE_DUTIES[variant];
+      const reed = makePeriodic(ctx, `reed:${duty}`, pulseHarmonics(duty, 24));
+      if (reed) osc("square", freq, 1, 0, 6 + variant * 3, 5.2, reed);
+      else osc("square", freq, 1, 0, 6 + variant * 3);
+      osc(extra, freq, 0.12, spread);
       break;
     }
-    case 9: // Pipe: soft sine with wide vibrato.
-      osc("sine", freq, 1, 0, 26, 4.8);
-      osc("triangle", freq, 0.2);
+    case 9: // Pipe: soft wave with wide vibrato and a breathy layer.
+      osc("sine", freq, 1, 0, 12 + variant * 3, 4.8);
+      osc(extra, freq, 0.22, spread * 0.4);
       break;
-    case 10: { // Synth lead: very narrow pulse plus detuned saw.
-      const lead = makePeriodic(ctx, "lead", pulseHarmonics(0.12, 24));
-      if (lead) osc("square", freq, 1, -8, 0, 0, lead);
-      else osc("square", freq, 1, -8);
-      osc("sawtooth", freq, 0.3, 12);
+    case 10: { // Synth lead: very narrow pulse plus a detuned saw.
+      const duty = PULSE_DUTIES[variant];
+      const lead = makePeriodic(ctx, `lead:${duty}`, pulseHarmonics(duty, 24));
+      if (lead) osc("square", freq, 1, -spread, 0, 0, lead);
+      else osc("square", freq, 1, -spread);
+      osc("sawtooth", freq, 0.3, spread);
+      osc(extra, freq * 2, 0.12);
       break;
     }
-    case 11: // Synth pad: detuned triangles and an octave sine.
-      osc("triangle", freq, 0.6, -10);
-      osc("triangle", freq, 0.6, 10);
+    case 11: // Synth pad: detuned triangles, octave sine and a soft wave.
+      osc("triangle", freq, 0.55, -spread);
+      osc("triangle", freq, 0.55, spread);
       osc("sine", freq * 2, 0.2);
+      osc(extra, freq, 0.15);
       break;
     case 12: // Synth effects: two FM stacks with odd ratios.
-      fm(7.13, 4);
-      fm(1.41, 1.5, 0.4);
+      fm(FM_RATIOS[variant], 2.5 + variant * 0.5);
+      fm(1.41 + variant * 0.3, 1.5, 0.4);
       break;
-    case 13: // Ethnic: bright pluck.
+    case 13: // Ethnic: bright pluck with an extra layer.
       osc("triangle", freq);
-      osc("sine", freq * 2, 0.4);
+      osc(extra, freq * 2, 0.4, spread * 0.4);
       break;
     case 14: // Percussive: tiny blip with a noise hit.
-      osc("square", freq, 0.7);
-      noiseHit(2.6, 0.35);
+      osc(variant % 2 ? "square" : extra, freq, 0.7);
+      noiseHit(1.4 + variant * 0.4, 0.3 + variant * 0.03);
       break;
     case 15: // Sound effects: screaming FM plus noise.
-      fm(1.414, 6);
-      noiseHit(0.8 + (n.note / 127) * 2, 0.5);
+      fm(FM_RATIOS[variant], 3 + variant);
+      noiseHit(0.5 + (n.note / 127) * 1.5 + variant * 0.3, 0.4 + variant * 0.05);
       break;
-    default: // 0 Piano: triangle with a quiet octave square.
+    default: // 0 Piano: triangle with a quiet octave layer.
       osc("triangle", freq);
-      osc("square", freq * 2, 0.25);
+      osc(extra, freq * 2, 0.25, spread * 0.3);
       break;
   }
 }
