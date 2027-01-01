@@ -1,5 +1,13 @@
 import { NeuralJoe } from "./neural.js";
 import { parseDrawRequest, drawPicture } from "./art.js";
+import {
+  composeSong,
+  parseMusicRequest,
+  parseStopMusicRequest,
+  playSong,
+  songFileName,
+  stopMusic,
+} from "./music.js";
 
 const STORAGE_KEY = "joe-ai-chat-neural-v1";
 
@@ -45,6 +53,17 @@ function loadHistory() {
         ) {
           kept.image = m.image;
           kept.alt = typeof m.alt === "string" ? m.alt.slice(0, 200) : "";
+        }
+        if (
+          m.music &&
+          typeof m.music === "object" &&
+          typeof m.music.title === "string" &&
+          Number.isFinite(Number(m.music.seed))
+        ) {
+          kept.music = {
+            title: m.music.title.slice(0, 80),
+            seed: Number(m.music.seed) >>> 0,
+          };
         }
         return kept;
       })
@@ -137,7 +156,7 @@ function makeAvatar() {
   return avatar;
 }
 
-function messageRow(role, content, image, alt) {
+function messageRow(role, content, image, alt, music, index) {
   const row = document.createElement("div");
   row.className = `row ${role}`;
 
@@ -157,6 +176,34 @@ function messageRow(role, content, image, alt) {
     bubble.prepend(art);
   }
 
+  // Joe's MIDI songs have a small player and a .mid download.
+  if (music && typeof music === "object") {
+    const tune = document.createElement("div");
+    tune.className = "tune";
+
+    const makeButton = (action, label) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "tune-btn";
+      button.dataset.musicAction = action;
+      button.dataset.msgIndex = String(index);
+      button.textContent = label;
+      return button;
+    };
+
+    const tag = document.createElement("span");
+    tag.className = "tune-tag";
+    tag.textContent = "MIDI file";
+
+    tune.append(
+      makeButton("play", "Play"),
+      makeButton("stop", "Stop"),
+      makeButton("download", "Download .mid"),
+      tag,
+    );
+    bubble.appendChild(tune);
+  }
+
   row.appendChild(bubble);
 
   return row;
@@ -171,9 +218,9 @@ function render() {
   els.empty.hidden = messages.length > 0;
 
   const frag = document.createDocumentFragment();
-  for (const m of messages) {
-    frag.appendChild(messageRow(m.role, m.content, m.image, m.alt));
-  }
+  messages.forEach((m, index) => {
+    frag.appendChild(messageRow(m.role, m.content, m.image, m.alt, m.music, index));
+  });
   els.messages.appendChild(frag);
   scrollToBottom();
 }
@@ -254,6 +301,18 @@ function applyInfo(info) {
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function downloadSong(song) {
+  const blob = new Blob([song.bytes], { type: "audio/midi" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = songFileName(song.title);
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 async function loadTrainingData() {
@@ -353,6 +412,32 @@ async function sendMessage(text) {
       return;
     }
 
+    if (parseStopMusicRequest(content)) {
+      stopMusic();
+      hideTyping();
+      messages.push({ role: "assistant", content: "Okay. I stopped the music." });
+      saveHistory();
+      render();
+      return;
+    }
+
+    const musicReq = parseMusicRequest(content);
+    if (musicReq) {
+      stopMusic();
+      const song = composeSong(musicReq.prompt);
+      const reply = `Here is my new song: "${song.title}". It is the worst music ever made. Every note is random. It is all MIDI, so you can download the .mid file and play it in any MIDI player.`;
+      hideTyping();
+      messages.push({
+        role: "assistant",
+        content: reply,
+        music: { title: song.title, seed: song.seed },
+      });
+      saveHistory();
+      render();
+      playSong(song);
+      return;
+    }
+
     if (!joe) throw new Error("Joe is still loading. Wait a second and try again.");
 
     const result = joe.reply(content);
@@ -400,6 +485,23 @@ els.chips.addEventListener("click", (event) => {
   const chip = event.target.closest(".chip");
   if (!chip) return;
   sendMessage(chip.textContent);
+});
+
+els.messages.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-music-action]");
+  if (!button) return;
+  const m = messages[Number(button.dataset.msgIndex)];
+  if (!m || !m.music) return;
+  if (button.dataset.musicAction === "stop") {
+    stopMusic();
+    return;
+  }
+  const song = composeSong(m.music.title, m.music.seed);
+  if (button.dataset.musicAction === "play") {
+    playSong(song);
+  } else if (button.dataset.musicAction === "download") {
+    downloadSong(song);
+  }
 });
 
 /* ---------- Start ---------- */
